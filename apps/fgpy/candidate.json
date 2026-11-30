@@ -1,13 +1,13 @@
 {
-    "schema_version":  1,
-    "app_id":  "fgpy",
-    "channel":  "candidate",
-    "version":  "2026.11.30.14.02.48",
-    "published_at":  "2026-11-30T14:05:46Z",
-    "mandatory":  false,
-    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-    "sha256":  "7afd2c26d2b3c3a9e7f2b09e2c0904b8c96a5805e75bca6a9b4708d625ad4130",
-    "source_commit":  "9267f7fb817a25581bf5b8153c65c613b9f62a18",
-    "automated_validation":  "passed",
-    "notes":  "feat: restaurar importacion de repuestos Tango"
+  "schema_version": 1,
+  "app_id": "fgpy",
+  "channel": "candidate",
+  "version": "2026.11.30.19.56.04",
+  "published_at": "2026-11-30T20:00:45Z",
+  "mandatory": false,
+  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
+  "sha256": "e5cdf4198559e89d31a3ceabaae2e8f659e594e04bdbfdc751c10cab47153e2e",
+  "source_commit": "159b548849b6ded3cdfcad58e3b194528d7675d6",
+  "automated_validation": "passed",
+  "notes": "Merge pull request #385 from oscarvogel/codex/adjuntos-ftp-confirmacion-taller"
 }
