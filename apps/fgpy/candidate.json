@@ -9,5 +9,8 @@
   "sha256": "1a355c3412f0ffc542a41dd3b1f0daa0eee792ab6ee8efe03ce9d6128045bea4",
   "source_commit": "869fcf940093615e098213287c891c19fa49db23",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "Actualizaciones varias del sistema."
+  "changelog_notes": [
+    "FTP de adjuntos: la carpeta puede quedar vacía si la cuenta ya está limitada a una. Si se corta la conexión, ya no avisa por error que faltan las tablas.",
+    "Orden de servicio: al guardar, ya no se inventa ni se borra el número de orden."
+  ]
 }
