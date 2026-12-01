@@ -1,13 +1,13 @@
 {
-    "schema_version":  1,
-    "app_id":  "fgpy",
-    "channel":  "previous",
-    "version":  "2026.11.28.11.01.53",
-    "published_at":  "2026-11-28T11:35:12Z",
-    "mandatory":  false,
-    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/previous/FGPY_Produccion_Setup.exe",
-    "sha256":  "8b740c91b3836995a80154fda389263756d8f72615a6bf46dff22134053dd8b1",
-    "source_commit":  "81cd74dab4798c60233b64abbacbef67616e48b9",
-    "automated_validation":  "passed",
-    "notes":  "Merge pull request #379 from oscarvogel/codex/correctivo-rapido-cerrado"
+  "schema_version": 1,
+  "app_id": "fgpy",
+  "channel": "previous",
+  "version": "2026.11.30.14.02.48",
+  "published_at": "2026-11-30T14:19:51Z",
+  "mandatory": false,
+  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/previous/FGPY_Produccion_Setup.exe",
+  "sha256": "7afd2c26d2b3c3a9e7f2b09e2c0904b8c96a5805e75bca6a9b4708d625ad4130",
+  "source_commit": "9267f7fb817a25581bf5b8153c65c613b9f62a18",
+  "automated_validation": "passed",
+  "notes": "Dashboard inicial con pestañas separadas para Producción y Mantenimiento; activar con pantalla_inicio = ambas. Importación de repuestos Tango restaurada con validaciones."
 }
