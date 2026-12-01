@@ -9,5 +9,9 @@
   "sha256": "dfaf7e23f53b45f68778f07e5b4300860bffd6989b7cf2b87877c33612d2dba5",
   "source_commit": "00d7dd76033bec1783986a68fbef8c8024eb3fe2",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "Actualizaciones varias del sistema."
+  "changelog_notes": [
+    "Tablero preventivo: la urgencia se ve como un semáforo (rojo vencido, naranja urgente, amarillo próximo).",
+    "Tablero preventivo: el botón \"Ver qué hacer\" muestra las tareas y los repuestos de un preventivo sin crear la orden.",
+    "Órdenes externas: al cerrarlas con el informe subido, se pueden confirmar los trabajos en el momento."
+  ]
 }
