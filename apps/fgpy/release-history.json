@@ -161,6 +161,14 @@
       "timestamp": "2026-12-01T12:55:38Z",
       "actor": "Ventas",
       "source": "local"
+    },
+    {
+      "action": "promote_candidate",
+      "version": "2026.12.01.13.38.51",
+      "sha256": "1a355c3412f0ffc542a41dd3b1f0daa0eee792ab6ee8efe03ce9d6128045bea4",
+      "timestamp": "2026-12-01T14:05:44Z",
+      "actor": "oscarvogel",
+      "run_id": "46663361364"
     }
   ]
 }
