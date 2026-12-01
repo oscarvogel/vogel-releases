@@ -1,13 +1,13 @@
 {
-    "schema_version":  1,
-    "app_id":  "fgpy",
-    "channel":  "latest",
-    "version":  "2026.11.30.14.02.48",
-    "published_at":  "2026-11-30T14:19:51Z",
-    "mandatory":  false,
-    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/FGPY_Produccion_Setup.exe",
-    "sha256":  "7afd2c26d2b3c3a9e7f2b09e2c0904b8c96a5805e75bca6a9b4708d625ad4130",
-    "source_commit":  "9267f7fb817a25581bf5b8153c65c613b9f62a18",
-    "automated_validation":  "passed",
-    "notes":  "Dashboard inicial con pestañas separadas para Producción y Mantenimiento; activar con pantalla_inicio = ambas. Importación de repuestos Tango restaurada con validaciones."
+  "schema_version": 1,
+  "app_id": "fgpy",
+  "channel": "latest",
+  "version": "2026.11.30.21.34.07",
+  "published_at": "2026-12-01T12:55:38Z",
+  "mandatory": false,
+  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/latest/FGPY_Produccion_Setup.exe",
+  "sha256": "a9f20d20f1dd35aa22354b7847130124483f3c9d62613cb64048b6213c2414ad",
+  "source_commit": "16e17f76135a667382d8f906ff57bb55d3ef544e",
+  "automated_validation": "passed",
+  "notes": "Orden de Servicio: las observaciones de cada renglon se conservan al volver a abrir y guardar la orden. Nueva pantalla Confirmar trabajos: el taller confirma por orden, o varias a la vez, los trabajos con informe adjunto. Los informes de las ordenes se pueden guardar en un servidor y abrir desde cualquier PC (requiere configurar FTP de adjuntos). Procesar con IA: lee informes en PDF con texto, propone los planes realizados y avisa si la orden ya existe. Siempre lo confirma el usuario."
 }
