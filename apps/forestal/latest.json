@@ -1,13 +1,13 @@
 {
-  "schema_version": 1,
-  "app_id": "forestal",
-  "channel": "latest",
-  "version": "2026.11.28.11.07.54",
-  "published_at": "2026-11-28T11:35:01Z",
-  "mandatory": false,
-  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/latest/Forestal_Produccion_Setup.exe",
-  "sha256": "fe7916af4fa4d3c441ebb57e27096e1e2a498e041fcf05254d1105a319c3f31c",
-  "source_commit": "81cd74dab4798c60233b64abbacbef67616e48b9",
-  "automated_validation": "passed",
-  "notes": "Merge pull request #379 from oscarvogel/codex/correctivo-rapido-cerrado"
+    "schema_version":  1,
+    "app_id":  "forestal",
+    "channel":  "latest",
+    "version":  "2026.12.02.19.04.01",
+    "published_at":  "2026-12-02T19:14:12Z",
+    "mandatory":  false,
+    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/Forestal_Produccion_Setup.exe",
+    "sha256":  "26eb90b4a7c1463a9d6aa11bf9b06c282d8b906993da6680f6aea25b6be68752",
+    "source_commit":  "481806c479a5f5ce08c11810320d97a67c5e383e",
+    "automated_validation":  "passed",
+    "notes":  "Merge pull request #398 from oscarvogel/codex/tablero-cerrar-os-km"
 }
