@@ -1,13 +1,13 @@
 {
-    "schema_version":  1,
-    "app_id":  "forestal",
-    "channel":  "candidate",
-    "version":  "2026.12.02.19.04.01",
-    "published_at":  "2026-12-02T19:07:29Z",
-    "mandatory":  false,
-    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-    "sha256":  "26eb90b4a7c1463a9d6aa11bf9b06c282d8b906993da6680f6aea25b6be68752",
-    "source_commit":  "481806c479a5f5ce08c11810320d97a67c5e383e",
-    "automated_validation":  "passed",
-    "notes":  "Merge pull request #398 from oscarvogel/codex/tablero-cerrar-os-km"
+  "schema_version": 1,
+  "app_id": "forestal",
+  "channel": "candidate",
+  "version": "2026.12.02.19.18.45",
+  "published_at": "2026-12-02T19:21:47Z",
+  "mandatory": false,
+  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
+  "sha256": "73a4b24f80a5d36e1ebaad97419149d17efd12fe63c357f854c28136ab865d45",
+  "source_commit": "481806c479a5f5ce08c11810320d97a67c5e383e",
+  "notes": "Candidate pendiente de validacion en PC piloto.",
+  "changelog_notes": "Actualizaciones varias del sistema."
 }
