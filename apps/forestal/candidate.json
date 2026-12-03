@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "forestal",
   "channel": "candidate",
-  "version": "2026.12.02.19.18.45",
-  "published_at": "2026-12-02T19:21:47Z",
+  "version": "2026.12.03.19.07.00",
+  "published_at": "2026-12-03T19:10:59Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-  "sha256": "73a4b24f80a5d36e1ebaad97419149d17efd12fe63c357f854c28136ab865d45",
-  "source_commit": "481806c479a5f5ce08c11810320d97a67c5e383e",
-  "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "Actualizaciones varias del sistema."
+  "sha256": "671170b2bf6e27632523adc7067e0c4c853c5c0aeb53b102865ba457968e8baa",
+  "source_commit": "8dd0f23f7edee6fa8eff90c90b2e54a1f5ee2f48",
+  "automated_validation": "passed",
+  "notes": "chore(mantenimiento): script para ordenar las tareas preventivas sin plan"
 }
