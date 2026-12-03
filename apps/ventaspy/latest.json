@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "app_id": "ventaspy",
+  "channel": "latest",
+  "version": "2026.12.03.17.40.29",
+  "published_at": "2026-12-03T20:44:27Z",
+  "mandatory": false,
+  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/latest/VentasPy_Setup.exe",
+  "sha256": "cb49478385a3cde042c00a7cacea97993d575e044b94b98f572bde5d2b195960",
+  "notes": "Primera versión del sistema nuevo: venta general y de supermercado, factura electrónica, notas de crédito y débito, tarjeta y financiación, remitos, clientes y artículos.",
+  "source_commit": "d2e1b8126df5999a260e56fdffe83ebe137e5650",
+  "signature": "43Rxk5xuvawiiDylJeoAjpsjunxK7lurBMIm3JNbxtLN3wPkxgWXA+SyjYlVgtuzA/5+qGNJ4vLFHDes5GRjAg=="
+}
