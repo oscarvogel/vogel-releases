@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "ventaspy",
   "channel": "latest",
-  "version": "2026.12.04.10.10.12",
-  "published_at": "2026-12-04T13:13:04Z",
+  "version": "2026.12.04.10.23.36",
+  "published_at": "2026-12-04T13:26:10Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/latest/VentasPy_Setup.exe",
-  "sha256": "aba07f3bb6384eb0a3ff7e8eeb33135a9938f29242218640a6f4d0ebb9a94450",
-  "notes": "Selector de empresa (varias empresas en una PC), tablas auxiliares (proveedores, grupos, formas de pago, localidades, unidades, divisas, impuestos, cajeros, tipos de comprobante y de flete) y stock y precios (ajuste de stock, actualización e incremento de precios, productos por proveedor e informes).",
-  "source_commit": "7f455cdc9be75bbe9f91a2b95b8a5901a6b81acc",
-  "signature": "pFX3fl0u2WLPtJzvCi2wsaAyEXtWlySC+phyPfdPHBRRjHuGjKu106UBc+nZiMM4OhSMBIsoIT3eR2ps/sQDBg=="
+  "sha256": "cd8457014ebb11576a1cef67e520e6754db10da14a4c95d842c5041c7a18edd6",
+  "notes": "El sistema se ajusta a pantallas chicas y notebooks: menú lateral con desplazamiento y tamaño automático (se puede elegir otro desde el menú del usuario). Incluye selector de empresa, tablas auxiliares y stock y precios.",
+  "source_commit": "fe40f8eeeecbf192fb51046411b28d5eb056e317",
+  "signature": "eX5KRbLK2uKUd2semtP8l5YuMkl54E/HM8Ye6bnxMROs3dQmvBx2BiqOnbJX+c6U6kOQxQydBYrxp1Y+uhHkDA=="
 }
