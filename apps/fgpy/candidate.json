@@ -9,5 +9,5 @@
   "sha256": "f3b0e587de50ab7080c2ac655715af7e19a0d5b2c220d8445f576eda41c6697e",
   "source_commit": "952855e2f121b4a09f98748fa6ec400cdeff90f5",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "Actualizaciones varias del sistema."
+  "changelog_notes": "Preventivos con IA: cargá la foto o el PDF del service, revisá las tareas y creá la orden. Buscá y cerrá órdenes desde el tablero. El Asistente IA responde por patente, tareas pendientes y lectura actual."
 }
