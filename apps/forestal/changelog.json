@@ -246,6 +246,13 @@
         "Ya se puede abrir la orden de servicio desde cualquier fila del tablero preventivo, incluso de los equipos que tenian tareas sin plan (camionetas y generadores).",
         "Esas tareas quedaron agrupadas bajo su plan de mantenimiento y sin filas duplicadas en el tablero."
       ]
+    },
+    {
+      "version": "2026.12.04.19.20.19",
+      "published_at": "2026-12-04T19:54:33Z",
+      "notes": [
+        "Preventivos con IA: cargá la foto o el PDF del service, revisá las tareas y creá la orden. Buscá y cerrá órdenes desde el tablero. El Asistente IA responde por patente, tareas pendientes y lectura actual."
+      ]
     }
   ]
 }

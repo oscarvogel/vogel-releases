@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "forestal",
   "channel": "previous",
-  "version": "2026.12.02.19.04.01",
-  "published_at": "2026-12-02T19:14:12Z",
+  "version": "2026.12.03.19.10.41",
+  "published_at": "2026-12-03T19:21:37Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/previous/Forestal_Produccion_Setup.exe",
-  "sha256": "26eb90b4a7c1463a9d6aa11bf9b06c282d8b906993da6680f6aea25b6be68752",
-  "source_commit": "481806c479a5f5ce08c11810320d97a67c5e383e",
-  "automated_validation": "passed",
-  "notes": "Merge pull request #398 from oscarvogel/codex/tablero-cerrar-os-km"
+  "sha256": "420635fee750d897d860aade41d8491c833fb41b65ac7b1e3b9bbeb46766d614",
+  "source_commit": "8dd0f23f7edee6fa8eff90c90b2e54a1f5ee2f48",
+  "notes": "Ya se puede abrir la orden de servicio desde cualquier fila del tablero preventivo, incluso de los equipos que tenian tareas sin plan (camionetas y generadores). Esas tareas quedaron agrupadas bajo su plan de mantenimiento y sin filas duplicadas en el tablero.",
+  "changelog_notes": "Actualizaciones varias del sistema."
 }
