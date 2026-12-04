@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "candidate",
-  "version": "2026.12.04.20.14.35",
-  "published_at": "2026-12-04T20:18:30Z",
+  "version": "2026.12.04.20.34.12",
+  "published_at": "2026-12-04T20:37:28Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-  "sha256": "68e53801d19d874a3704440a5087df7251008e8fc3ce692b1b5b0d3ed9caffce",
-  "source_commit": "2edbf4881e175c9d71ac5d92c77067b87324906a",
+  "sha256": "a8f060d291454c0e357e339194fae18a4f47f9999f3d0cf25cae310039f73ee7",
+  "source_commit": "a57283735162fc482958056ae105e71a2b021226",
   "notes": "Candidate pendiente de validacion en PC piloto.",
   "changelog_notes": "Actualizaciones varias del sistema."
 }
