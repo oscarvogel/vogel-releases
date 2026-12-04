@@ -181,6 +181,13 @@
         "FTP de adjuntos: la carpeta puede quedar vacía si la cuenta ya está limitada a una. Si se corta la conexión, ya no avisa por error que faltan las tablas.",
         "Orden de servicio: al guardar, ya no se inventa ni se borra el número de orden."
       ]
+    },
+    {
+      "version": "2026.12.04.19.15.28",
+      "published_at": "2026-12-04T19:53:24Z",
+      "notes": [
+        "Preventivos con IA: cargá la foto o el PDF del service, revisá las tareas y creá la orden. Buscá y cerrá órdenes desde el tablero. El Asistente IA responde por patente, tareas pendientes y lectura actual."
+      ]
     }
   ]
 }
