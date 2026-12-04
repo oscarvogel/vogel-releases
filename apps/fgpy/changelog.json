@@ -188,6 +188,13 @@
       "notes": [
         "Preventivos con IA: cargá la foto o el PDF del service, revisá las tareas y creá la orden. Buscá y cerrá órdenes desde el tablero. El Asistente IA responde por patente, tareas pendientes y lectura actual."
       ]
+    },
+    {
+      "version": "2026.12.04.20.34.12",
+      "published_at": "2026-12-04T20:42:59Z",
+      "notes": [
+        "El Asistente IA ahora interpreta la pregunta primero: listas por marca, tareas pendientes y lectura de uno o varios equipos. Se guardan las interacciones y el feedback para mejorar el asistente. Carga de preventivos: la fecha dd-mm-aa se toma como día-mes-año."
+      ]
     }
   ]
 }

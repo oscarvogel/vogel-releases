@@ -2,11 +2,11 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "latest",
-  "version": "2026.12.04.19.15.28",
-  "published_at": "2026-12-04T19:53:24Z",
+  "version": "2026.12.04.20.34.12",
+  "published_at": "2026-12-04T20:42:59Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/latest/FGPY_Produccion_Setup.exe",
-  "sha256": "f3b0e587de50ab7080c2ac655715af7e19a0d5b2c220d8445f576eda41c6697e",
-  "source_commit": "952855e2f121b4a09f98748fa6ec400cdeff90f5",
-  "notes": "Preventivos con IA: cargá la foto o el PDF del service, revisá las tareas y creá la orden. Buscá y cerrá órdenes desde el tablero. El Asistente IA responde por patente, tareas pendientes y lectura actual."
+  "sha256": "a8f060d291454c0e357e339194fae18a4f47f9999f3d0cf25cae310039f73ee7",
+  "source_commit": "a57283735162fc482958056ae105e71a2b021226",
+  "notes": "El Asistente IA ahora interpreta la pregunta primero: listas por marca, tareas pendientes y lectura de uno o varios equipos. Se guardan las interacciones y el feedback para mejorar el asistente. Carga de preventivos: la fecha dd-mm-aa se toma como día-mes-año."
 }
