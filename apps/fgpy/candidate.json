@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "candidate",
-  "version": "2026.12.04.19.15.28",
-  "published_at": "2026-12-04T19:18:31Z",
+  "version": "2026.12.04.20.14.35",
+  "published_at": "2026-12-04T20:18:30Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-  "sha256": "f3b0e587de50ab7080c2ac655715af7e19a0d5b2c220d8445f576eda41c6697e",
-  "source_commit": "952855e2f121b4a09f98748fa6ec400cdeff90f5",
+  "sha256": "68e53801d19d874a3704440a5087df7251008e8fc3ce692b1b5b0d3ed9caffce",
+  "source_commit": "2edbf4881e175c9d71ac5d92c77067b87324906a",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "Preventivos con IA: cargá la foto o el PDF del service, revisá las tareas y creá la orden. Buscá y cerrá órdenes desde el tablero. El Asistente IA responde por patente, tareas pendientes y lectura actual."
+  "changelog_notes": "Actualizaciones varias del sistema."
 }
