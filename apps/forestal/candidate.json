@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "forestal",
   "channel": "candidate",
-  "version": "2026.12.04.19.20.19",
-  "published_at": "2026-12-04T19:23:36Z",
+  "version": "2026.12.04.20.19.46",
+  "published_at": "2026-12-04T20:22:26Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-  "sha256": "6f46454405aae2064f3ce338d8ac2c9a377dc9962469b74359a8f4f55ac45066",
-  "source_commit": "952855e2f121b4a09f98748fa6ec400cdeff90f5",
+  "sha256": "c00e4e72759c0704c756d6dc4c13f55e7a3c4b81f52b7038e8b1d61e9c97e7d9",
+  "source_commit": "2edbf4881e175c9d71ac5d92c77067b87324906a",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "Preventivos con IA: cargá la foto o el PDF del service, revisá las tareas y creá la orden. Buscá y cerrá órdenes desde el tablero. El Asistente IA responde por patente, tareas pendientes y lectura actual."
+  "changelog_notes": "Actualizaciones varias del sistema."
 }
