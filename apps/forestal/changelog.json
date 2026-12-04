@@ -260,6 +260,13 @@
       "notes": [
         "El Asistente IA ahora interpreta la pregunta primero: listas por marca, tareas pendientes y lectura de uno o varios equipos. Se guardan las interacciones y el feedback para mejorar el asistente. Carga de preventivos: la fecha dd-mm-aa se toma como día-mes-año."
       ]
+    },
+    {
+      "version": "2026.12.04.21.29.31",
+      "published_at": "2026-12-04T21:34:37Z",
+      "notes": [
+        "El Asistente IA guarda todas las interacciones y errores en la base central para analizarlos. Además, responde listas por marca y la lectura de varios equipos."
+      ]
     }
   ]
 }
