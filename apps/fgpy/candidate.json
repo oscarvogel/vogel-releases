@@ -9,5 +9,5 @@
   "sha256": "e82a57fc406ea5023ab5ce527c88885f59bf65b09ea3e9a58826fbf583a09991",
   "source_commit": "523628a614d16ac156e711bad542e2774944a4eb",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "Actualizaciones varias del sistema."
+  "changelog_notes": "El Asistente IA guarda todas las interacciones y errores en la base central para analizarlos. Ademas, responde listas por marca y la lectura de varios equipos."
 }
