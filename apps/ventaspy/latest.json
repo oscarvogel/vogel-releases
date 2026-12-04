@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "ventaspy",
   "channel": "latest",
-  "version": "2026.12.04.17.12.25",
-  "published_at": "2026-12-04T20:15:33Z",
+  "version": "2026.12.04.18.17.25",
+  "published_at": "2026-12-04T21:20:01Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/latest/VentasPy_Setup.exe",
-  "sha256": "77247f49defa7fff74d692a03ad5f956d043b9706cf5ec1d6db9d6313f1b0dd1",
-  "notes": "Nota de débito por cheque devuelto; factura con pago anticipado y remitos que la descuentan; factura mensual de todos los clientes de una vez; reimpresión de facturas, remitos, pagarés y comprobantes de retiro.",
-  "source_commit": "f8efd3440497c02b6b880e6dce6a5f4abd7ebbaf",
-  "signature": "jtQNYhfpy3QuCKEARvHBbsOY+kcsaKP87HdPziguwnCNedLSQICZNkzROtPbg2UsAci4c0ieZSASk1G7LJ98Cg=="
+  "sha256": "8fd643f42e22f91c0159b4918e555ccc4e763b95404f417ed0b5ac22932401c0",
+  "notes": "Logo y enlace de Vogel Consultoría en el ingreso, «Acerca de» y nuevo ícono. Corrige las actualizaciones automáticas en las PC donde no se podían descargar (error de certificado); también evita ese error al conectar con AFIP.",
+  "source_commit": "c8754198800819236ced69dab4d7badef027270d",
+  "signature": "FNPCVRiHABmHjjh7ckFMA+EJYeNLfBrjpCGqY6YCm6RQNMHSY3Ae0bYmFrtpg6jrIOnQ4OGVJOUqZsYnTQmoCA=="
 }
