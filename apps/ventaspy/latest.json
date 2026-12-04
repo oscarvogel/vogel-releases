@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "ventaspy",
   "channel": "latest",
-  "version": "2026.12.04.08.08.19",
-  "published_at": "2026-12-04T11:11:03Z",
+  "version": "2026.12.04.08.29.16",
+  "published_at": "2026-12-04T11:37:30Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/latest/VentasPy_Setup.exe",
-  "sha256": "9ebc56b80710b9db24ae76b10e208d46a415979f4356773493b06bc4131ac7a4",
-  "notes": "Cobranzas de préstamos (cobro de cuotas con recargo por mora, anulación, reimpresión e informes) e informes de caja (listado y cierre, con las notas de crédito restando y el efectivo real).",
-  "source_commit": "80a615b3e3d7ef01faf5d97cac3d41042c9f6810",
-  "signature": "fajCEi3cU/HtCNWUg/4jW4yLmSQkYg0nC1eil3RneWU5aNQPcePvPBHo0hhkzGDXvaQu3XVzGKn7Zwf82dX+Cg=="
+  "sha256": "87540659e31cee5f3537788aeeec31624236ab861827d0ea52904c528036c116",
+  "notes": "Cobranzas de préstamos, informes de caja (listado y cierre) y actualizador corregido: busca cada media hora y avisa mientras descarga.",
+  "source_commit": "e5338dbd071a3ffbadb22a4e705ec31fdece0fec",
+  "signature": "YYlKem7SJaJrp0rIAhnTNMb0MTqlVaD0GqZFnJqZNdSuFZcrp957z5uCjv6x0JeonwU2Jy/0Q4LIOQoq3qRDDQ=="
 }
