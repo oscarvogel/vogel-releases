@@ -9,5 +9,5 @@
   "sha256": "a8f060d291454c0e357e339194fae18a4f47f9999f3d0cf25cae310039f73ee7",
   "source_commit": "a57283735162fc482958056ae105e71a2b021226",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "Actualizaciones varias del sistema."
+  "changelog_notes": "El Asistente IA ahora interpreta la pregunta primero: listas por marca, tareas pendientes y lectura de uno o varios equipos. Se guardan las interacciones y el feedback para mejorar el asistente. Carga de preventivos: la fecha dd-mm-aa se toma como día-mes-año."
 }
