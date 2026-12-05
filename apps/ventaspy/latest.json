@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "ventaspy",
   "channel": "latest",
-  "version": "2026.12.04.18.17.25",
-  "published_at": "2026-12-04T21:20:01Z",
+  "version": "2026.12.05.07.19.18",
+  "published_at": "2026-12-05T10:22:07Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/latest/VentasPy_Setup.exe",
-  "sha256": "8fd643f42e22f91c0159b4918e555ccc4e763b95404f417ed0b5ac22932401c0",
-  "notes": "Logo y enlace de Vogel Consultoría en el ingreso, «Acerca de» y nuevo ícono. Corrige las actualizaciones automáticas en las PC donde no se podían descargar (error de certificado); también evita ese error al conectar con AFIP.",
-  "source_commit": "c8754198800819236ced69dab4d7badef027270d",
-  "signature": "FNPCVRiHABmHjjh7ckFMA+EJYeNLfBrjpCGqY6YCm6RQNMHSY3Ae0bYmFrtpg6jrIOnQ4OGVJOUqZsYnTQmoCA=="
+  "sha256": "2b95310fa389850179f576602d8bac2f29c4edcd5e329710ffe27f20b574d70a",
+  "notes": "Importador de listas de precios de proveedores (Excel o CSV, sin Excel instalado) con vista previa. Requiere actualizar la base al instalar (tabla nueva, el sistema anterior sigue igual).",
+  "source_commit": "02965340463a279c656e32ad5a582f76fc9a7f75",
+  "signature": "1n9h6OjJDitYSZzbKe1/zlmjJJA2Xym7d4TXbEE+g6SlOE44hGj8ymQJHkfIDaQbmucROxl718UrdEJKjpYGDg=="
 }
