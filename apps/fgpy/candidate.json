@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "candidate",
-  "version": "2026.12.04.21.24.28",
-  "published_at": "2026-12-04T21:28:01Z",
+  "version": "2026.12.05.11.00.55",
+  "published_at": "2026-12-05T11:03:24Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-  "sha256": "e82a57fc406ea5023ab5ce527c88885f59bf65b09ea3e9a58826fbf583a09991",
-  "source_commit": "523628a614d16ac156e711bad542e2774944a4eb",
+  "sha256": "14c7cbbc60310d7d04bfc7687d7972fd728a50e7525e4a218e860fa7c6cdeda1",
+  "source_commit": "cd707f47ad3b65fee5b5c5c1024861faf6707dce",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "El Asistente IA guarda todas las interacciones y errores en la base central para analizarlos. Además, responde listas por marca y la lectura de varios equipos."
+  "changelog_notes": "Actualizaciones varias del sistema."
 }
