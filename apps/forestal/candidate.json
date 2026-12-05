@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "forestal",
   "channel": "candidate",
-  "version": "2026.12.04.21.29.31",
-  "published_at": "2026-12-04T21:32:19Z",
+  "version": "2026.12.05.11.04.51",
+  "published_at": "2026-12-05T11:07:48Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-  "sha256": "7368f0f0774fb93de85a6049277a817880ce2738dae7c1a9588a0cc604be354a",
-  "source_commit": "523628a614d16ac156e711bad542e2774944a4eb",
+  "sha256": "ec2f254ef04807a49491253e07258e0bfffda42c1f8b5238c8df9905ccc79564",
+  "source_commit": "cd707f47ad3b65fee5b5c5c1024861faf6707dce",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "El Asistente IA guarda todas las interacciones y errores en la base central para analizarlos. Además, responde listas por marca y la lectura de varios equipos."
+  "changelog_notes": "Actualizaciones varias del sistema."
 }
