@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "ventaspy",
   "channel": "latest",
-  "version": "2026.12.05.07.19.18",
-  "published_at": "2026-12-05T10:22:07Z",
+  "version": "2026.12.05.09.26.09",
+  "published_at": "2026-12-05T12:29:11Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/latest/VentasPy_Setup.exe",
-  "sha256": "2b95310fa389850179f576602d8bac2f29c4edcd5e329710ffe27f20b574d70a",
-  "notes": "Importador de listas de precios de proveedores (Excel o CSV, sin Excel instalado) con vista previa. Requiere actualizar la base al instalar (tabla nueva, el sistema anterior sigue igual).",
-  "source_commit": "02965340463a279c656e32ad5a582f76fc9a7f75",
-  "signature": "1n9h6OjJDitYSZzbKe1/zlmjJJA2Xym7d4TXbEE+g6SlOE44hGj8ymQJHkfIDaQbmucROxl718UrdEJKjpYGDg=="
+  "sha256": "15e072b24fdd06ee3235b88ee97fe16eeb057aed015eec2383027dc190d9f967",
+  "notes": "Informes de ventas: listado de ventas, ventas por tipo de comprobante, ventas por rubro, movimientos del cliente, grupos y proveedores, y artículos por proveedor (en pantalla, impresos y en Excel). Desde el menú ya se abren la carga de remitos, facturar detalle, la nota de crédito y la emisión de factura electrónica. El buscador ya no pierde letras al escribir rápido.",
+  "source_commit": "fe71ed08f388df8052372ebdb4831786127ad1a4",
+  "signature": "8UwYXxTVPvlSr/Xo8Yh5XBQrRrbFsbMWnE0iL6rUQcq7UKv0JtVXNcqzxMOARxjUtbYIpNyneuZKw2wzYCvICA=="
 }
