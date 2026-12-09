@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "candidate",
-  "version": "2026.12.09.11.15.32",
-  "published_at": "2026-12-09T11:18:54Z",
+  "version": "2026.12.09.12.38.53",
+  "published_at": "2026-12-09T12:42:24Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-  "sha256": "d614899db0d7389df580a265176a3f2303136325e11b2634e54e8ff75fe9b012",
-  "source_commit": "e30e88d027613b667a466dadebb1b2d8f68d2342",
+  "sha256": "dcf5ec86fe306fb9b568b57fbc9a4bcc2dd508a09efea0b131674522a0b4b95b",
+  "source_commit": "5aa0e350a5414374a2e438fbf088529577ce2aee",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "incluir planes al dia en el PDF del tablero preventivo"
+  "changelog_notes": "Actualizaciones varias del sistema."
 }
