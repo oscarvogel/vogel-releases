@@ -1,12 +1,12 @@
 {
-  "schema_version": 1,
-  "app_id": "fgpy",
-  "channel": "previous",
-  "version": "2026.12.04.20.34.12",
-  "published_at": "2026-12-04T20:42:59Z",
-  "mandatory": false,
-  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/previous/FGPY_Produccion_Setup.exe",
-  "sha256": "a8f060d291454c0e357e339194fae18a4f47f9999f3d0cf25cae310039f73ee7",
-  "source_commit": "a57283735162fc482958056ae105e71a2b021226",
-  "notes": "El Asistente IA ahora interpreta la pregunta primero: listas por marca, tareas pendientes y lectura de uno o varios equipos. Se guardan las interacciones y el feedback para mejorar el asistente. Carga de preventivos: la fecha dd-mm-aa se toma como día-mes-año."
+    "schema_version":  1,
+    "app_id":  "fgpy",
+    "channel":  "previous",
+    "version":  "2026.12.04.21.24.28",
+    "published_at":  "2026-12-04T21:33:58Z",
+    "mandatory":  false,
+    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/previous/FGPY_Produccion_Setup.exe",
+    "sha256":  "e82a57fc406ea5023ab5ce527c88885f59bf65b09ea3e9a58826fbf583a09991",
+    "source_commit":  "523628a614d16ac156e711bad542e2774944a4eb",
+    "notes":  "El Asistente IA guarda todas las interacciones y errores en la base central para analizarlos. Además, responde listas por marca y la lectura de varios equipos."
 }
