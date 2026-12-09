@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "forestal",
   "channel": "candidate",
-  "version": "2026.12.07.21.17.27",
-  "published_at": "2026-12-07T21:21:38Z",
+  "version": "2026.12.09.11.20.24",
+  "published_at": "2026-12-09T11:24:05Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-  "sha256": "39ade161162949af913802396917de2dcf50ea55c3d3a989faf89f8ece8504fb",
-  "source_commit": "d9f97e5f6bbed7f97107c500220e42523e1d59f0",
+  "sha256": "ce4d338f7120a4906368bedf8f45980c7cd51353e131ed351c697eb3b9f8d3c7",
+  "source_commit": "e30e88d027613b667a466dadebb1b2d8f68d2342",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "Actualizaciones varias del sistema."
+  "changelog_notes": "incluir planes al dia en el PDF del tablero preventivo"
 }
