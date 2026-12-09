@@ -75,3 +75,4 @@
 {"operation":"promote_candidate","at":"2026-12-03T21:14:22.1353190Z","actor":"oscarvogel","run_id":"47204392310","version":"2026.12.03.21.05.06","sha256":"9ec03768654bef65c3ed0f810a9c979d536d5717be800c93348affb3a4aa9eb9"}
 {"operation":"promote_candidate","at":"2026-12-05T14:35:39.4373751Z","actor":"oscarvogel","run_id":"47531378800","version":"2026.12.05.14.29.52","sha256":"341f430f2dd951123160394266364248ac4357b913dbeb2bb69146f25eca7b0e"}
 {"operation":"promote_candidate","at":"2026-12-09T17:27:21.5405586Z","actor":"oscarvogel","run_id":"48361756158","version":"2026.12.09.17.14.44","sha256":"0afe9700e7527649f3c9d2fda5aa58e126607dbbe7c0f1f6d7fae8b391cf4609"}
+{"operation":"promote_candidate","at":"2026-12-09T18:37:51.4173211Z","actor":"oscarvogel","run_id":"48376089624","version":"2026.12.09.18.22.59","sha256":"014eeec0c377cb83702ea6bce10c9baf51e6dc916461f0eea9da90d4ca095231"}
