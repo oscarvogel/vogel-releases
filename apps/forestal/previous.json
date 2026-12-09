@@ -1,12 +1,12 @@
 {
-  "schema_version": 1,
-  "app_id": "forestal",
-  "channel": "previous",
-  "version": "2026.12.04.20.39.28",
-  "published_at": "2026-12-04T20:43:38Z",
-  "mandatory": false,
-  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/previous/Forestal_Produccion_Setup.exe",
-  "sha256": "d73eafbfa6e2d653c51a032da07096b233ce813122073eca3732a91f3bb69704",
-  "source_commit": "a57283735162fc482958056ae105e71a2b021226",
-  "notes": "El Asistente IA ahora interpreta la pregunta primero: listas por marca, tareas pendientes y lectura de uno o varios equipos. Se guardan las interacciones y el feedback para mejorar el asistente. Carga de preventivos: la fecha dd-mm-aa se toma como día-mes-año."
+    "schema_version":  1,
+    "app_id":  "forestal",
+    "channel":  "previous",
+    "version":  "2026.12.04.21.29.31",
+    "published_at":  "2026-12-04T21:34:37Z",
+    "mandatory":  false,
+    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/previous/Forestal_Produccion_Setup.exe",
+    "sha256":  "7368f0f0774fb93de85a6049277a817880ce2738dae7c1a9588a0cc604be354a",
+    "source_commit":  "523628a614d16ac156e711bad542e2774944a4eb",
+    "notes":  "El Asistente IA guarda todas las interacciones y errores en la base central para analizarlos. Además, responde listas por marca y la lectura de varios equipos."
 }
