@@ -1,12 +1,13 @@
 {
-  "schema_version": 1,
-  "app_id": "fgpy",
-  "channel": "latest",
-  "version": "2026.12.04.21.24.28",
-  "published_at": "2026-12-04T21:33:58Z",
-  "mandatory": false,
-  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/latest/FGPY_Produccion_Setup.exe",
-  "sha256": "e82a57fc406ea5023ab5ce527c88885f59bf65b09ea3e9a58826fbf583a09991",
-  "source_commit": "523628a614d16ac156e711bad542e2774944a4eb",
-  "notes": "El Asistente IA guarda todas las interacciones y errores en la base central para analizarlos. Además, responde listas por marca y la lectura de varios equipos."
+    "schema_version":  1,
+    "app_id":  "fgpy",
+    "channel":  "latest",
+    "version":  "2026.12.09.12.38.53",
+    "published_at":  "2026-12-09T12:48:49Z",
+    "mandatory":  false,
+    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/FGPY_Produccion_Setup.exe",
+    "sha256":  "dcf5ec86fe306fb9b568b57fbc9a4bcc2dd508a09efea0b131674522a0b4b95b",
+    "source_commit":  "5aa0e350a5414374a2e438fbf088529577ce2aee",
+    "notes":  "Preventivos con IA: las tareas sin evidencia quedan sin confirmar y no se marcan como realizadas. El tablero preventivo usa las lecturas de Registro de Viajes de los camiones y el PDF puede incluir los planes al dia. Carga de la OC 112 de Pegasus y del servicio de motor del Saveiro en el plan.",
+    "changelog_notes":  "Actualizaciones varias del sistema."
 }
