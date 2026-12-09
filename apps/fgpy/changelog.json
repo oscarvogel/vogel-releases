@@ -211,6 +211,13 @@
                                        "El tablero preventivo usa las lecturas de Registro de Viajes de los camiones y el PDF puede incluir los planes al dia.",
                                        "Carga de la OC 112 de Pegasus y del servicio de motor del Saveiro en el plan."
                                    ]
+                     },
+                     {
+                         "version":  "2026.12.09.17.26.39",
+                         "published_at":  "2026-12-09T18:01:47Z",
+                         "notes":  [
+                                       "Candidate pendiente de validacion en PC piloto."
+                                   ]
                      }
                  ]
 }
