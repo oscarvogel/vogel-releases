@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "candidate",
-  "version": "2026.12.09.17.26.39",
-  "published_at": "2026-12-09T17:29:27Z",
+  "version": "2026.12.10.11.54.42",
+  "published_at": "2026-12-10T11:58:10Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-  "sha256": "7f7ad4817d2a97eb7de2b9096dd29e6b0f3ef57ca4c47cac266f7bb1272417a6",
-  "source_commit": "ea865f1182341fb75e9a47eb14aeb1f2a70c4416",
+  "sha256": "f28035c0d99b166b17e5d6abc7e755ff46d1bc7dfe1b9ff952036245f02f9ef6",
+  "source_commit": "f120d7e85b846a9d3a538e8398b8fac322f31aa9",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "validar la fecha del parte de produccion"
+  "changelog_notes": "avisar URGENTE a 1.000 km y 50 horas (#417)"
 }
