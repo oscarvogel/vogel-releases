@@ -9,5 +9,5 @@
   "sha256": "f28035c0d99b166b17e5d6abc7e755ff46d1bc7dfe1b9ff952036245f02f9ef6",
   "source_commit": "f120d7e85b846a9d3a538e8398b8fac322f31aa9",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "avisar URGENTE a 1.000 km y 50 horas (#417)"
+  "changelog_notes": "El tablero avisa URGENTE cuando faltan 1.000 km para el service en camiones y camionetas, y 50 horas en la maquinaria (antes avisaba a 50 de cualquier unidad)."
 }
