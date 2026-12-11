@@ -163,6 +163,15 @@
                            "approved_by":  "oscarvogel",
                            "workflow_run":  "local-2026-11-06-212917",
                            "action":  "promote_candidate"
+                       },
+                       {
+                           "version":  "2026.12.11.11.53.39",
+                           "sha256":  "0144ae215c602cbb628433103651797629b3ded9b59b4f6b6ce16025a57f2d28",
+                           "promoted_at":  "2026-12-11T12:21:32Z",
+                           "source_commit":  "0eabdba3c673a77c76b4f1045a65d92a8b80feb3",
+                           "approved_by":  "oscarvogel",
+                           "workflow_run":  "local-2026-12-11-122133",
+                           "action":  "promote_candidate"
                        }
                    ]
 }
