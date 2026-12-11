@@ -1,13 +1,12 @@
 {
-    "schema_version":  1,
-    "app_id":  "forestal",
-    "channel":  "latest",
-    "version":  "2026.12.09.12.44.10",
-    "published_at":  "2026-12-09T12:50:16Z",
-    "mandatory":  false,
-    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/Forestal_Produccion_Setup.exe",
-    "sha256":  "afbf56992ebee733160885b7ed98f4a761aab10fd7b5bf6d5c7c9478298c7643",
-    "source_commit":  "5aa0e350a5414374a2e438fbf088529577ce2aee",
-    "notes":  "Preventivos con IA: las tareas sin evidencia quedan sin confirmar y no se marcan como realizadas. El PDF del tablero preventivo puede incluir los planes al dia. Nuevo KPI de mantenimiento con plan de accion y seguimiento del backlog.",
-    "changelog_notes":  "Actualizaciones varias del sistema."
+  "schema_version": 1,
+  "app_id": "forestal",
+  "channel": "latest",
+  "version": "2026.12.11.16.56.34",
+  "published_at": "2026-12-11T17:06:10Z",
+  "mandatory": false,
+  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/latest/Forestal_Produccion_Setup.exe",
+  "sha256": "b2bd390e323215a2b3f43a5e13d9eeea0edd5f4b6fe0e625d71782960ae7be23",
+  "source_commit": "152da957ba5c089b88771b487430c75d1f29df2c",
+  "notes": "marcar preventivo por defecto y preguntar cierre al crear la OS"
 }

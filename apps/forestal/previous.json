@@ -1,12 +1,13 @@
 {
-    "schema_version":  1,
-    "app_id":  "forestal",
-    "channel":  "previous",
-    "version":  "2026.12.04.21.29.31",
-    "published_at":  "2026-12-04T21:34:37Z",
-    "mandatory":  false,
-    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/previous/Forestal_Produccion_Setup.exe",
-    "sha256":  "7368f0f0774fb93de85a6049277a817880ce2738dae7c1a9588a0cc604be354a",
-    "source_commit":  "523628a614d16ac156e711bad542e2774944a4eb",
-    "notes":  "El Asistente IA guarda todas las interacciones y errores en la base central para analizarlos. Además, responde listas por marca y la lectura de varios equipos."
+  "schema_version": 1,
+  "app_id": "forestal",
+  "channel": "previous",
+  "version": "2026.12.09.12.44.10",
+  "published_at": "2026-12-09T12:50:16Z",
+  "mandatory": false,
+  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/previous/Forestal_Produccion_Setup.exe",
+  "sha256": "afbf56992ebee733160885b7ed98f4a761aab10fd7b5bf6d5c7c9478298c7643",
+  "source_commit": "5aa0e350a5414374a2e438fbf088529577ce2aee",
+  "notes": "Preventivos con IA: las tareas sin evidencia quedan sin confirmar y no se marcan como realizadas. El PDF del tablero preventivo puede incluir los planes al dia. Nuevo KPI de mantenimiento con plan de accion y seguimiento del backlog.",
+  "changelog_notes": "Actualizaciones varias del sistema."
 }
