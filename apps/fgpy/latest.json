@@ -1,13 +1,12 @@
 {
-    "schema_version":  1,
-    "app_id":  "fgpy",
-    "channel":  "latest",
-    "version":  "2026.12.11.13.29.44",
-    "published_at":  "2026-12-11T14:16:30Z",
-    "mandatory":  false,
-    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/FGPY_Produccion_Setup.exe",
-    "sha256":  "9d7b0fb48b4efa3457cb1da382544e318f485a183eae971e0c7d548d5ac8af59",
-    "source_commit":  "4b2219961c9ff3bf405f7a026a9c322011dce9d1",
-    "notes":  "Candidate pendiente de validacion en PC piloto.",
-    "changelog_notes":  "consultar planes y tareas cargadas y tolerar patentes mal escritas"
+  "schema_version": 1,
+  "app_id": "fgpy",
+  "channel": "latest",
+  "version": "2026.12.11.16.51.47",
+  "published_at": "2026-12-11T17:05:12Z",
+  "mandatory": false,
+  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/latest/FGPY_Produccion_Setup.exe",
+  "sha256": "09524b5deaabc8e52b279d0e3f1c8ee03e92fa0b89e9cf2a9a78fa330fe240d5",
+  "source_commit": "152da957ba5c089b88771b487430c75d1f29df2c",
+  "notes": "marcar preventivo por defecto y preguntar cierre al crear la OS"
 }
