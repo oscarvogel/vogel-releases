@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "forestal",
   "channel": "candidate",
-  "version": "2026.12.10.11.59.50",
-  "published_at": "2026-12-10T12:02:39Z",
+  "version": "2026.12.11.13.35.18",
+  "published_at": "2026-12-11T13:38:33Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-  "sha256": "96daceadde47a651504f72d29a8c661c34636ab0c842a4b3ecad87b0760de039",
-  "source_commit": "f120d7e85b846a9d3a538e8398b8fac322f31aa9",
+  "sha256": "7119e9c281e9e2d4416c1eda6088bb7c4a9a1c8e89aa7f266cd43a826e911091",
+  "source_commit": "4b2219961c9ff3bf405f7a026a9c322011dce9d1",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "avisar URGENTE a 1.000 km y 50 horas (#417)"
+  "changelog_notes": "consultar planes y tareas cargadas y tolerar patentes mal escritas"
 }
