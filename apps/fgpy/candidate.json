@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "candidate",
-  "version": "2026.12.14.10.16.16",
-  "published_at": "2026-12-14T10:27:42Z",
+  "version": "2026.12.14.18.26.08",
+  "published_at": "2026-12-14T18:29:17Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-  "sha256": "d38cee6426c546de9b8ee1941714990909e4d8411e4fb334a27c446c63a4ac16",
-  "source_commit": "f5013cfc838179b9c9c9275cebf508c75d9d84d4",
-  "automated_validation": "passed",
-  "notes": "Merge pull request #424 from oscarvogel/codex/pin-pyqt5libs-89"
+  "sha256": "dfe2a65c4b429855e19192d35e433152ce626a2f866382e3c4dd33383f9e3d0a",
+  "source_commit": "6253dddc41790d96a45755a49aaef20ea0ca91aa",
+  "notes": "Candidate pendiente de validacion en PC piloto.",
+  "changelog_notes": "informe de filas sin plan y corte del 14/12"
 }
