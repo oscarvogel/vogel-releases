@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "candidate",
-  "version": "2026.12.14.18.26.08",
-  "published_at": "2026-12-14T18:29:17Z",
+  "version": "2026.12.14.19.20.22",
+  "published_at": "2026-12-14T19:23:52Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-  "sha256": "dfe2a65c4b429855e19192d35e433152ce626a2f866382e3c4dd33383f9e3d0a",
-  "source_commit": "6253dddc41790d96a45755a49aaef20ea0ca91aa",
+  "sha256": "203b08ddfa2b36104bc4aa39662da87403435209098468f2e2e92fffa59aee93",
+  "source_commit": "7698d4e94bc7de31f1f23a0440c6a1f9652aecc9",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "informe de filas sin plan y corte del 14/12"
+  "changelog_notes": "proponer OS pendiente con faltantes y roturas detectados por IA"
 }
