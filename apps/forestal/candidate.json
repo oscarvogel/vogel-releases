@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "forestal",
   "channel": "candidate",
-  "version": "2026.12.14.10.28.03",
-  "published_at": "2026-12-14T10:33:57Z",
+  "version": "2026.12.14.18.30.48",
+  "published_at": "2026-12-14T18:33:15Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-  "sha256": "c66fb4d02794804fe9aaf663c916dbfdf3bc8c8fe48d1034b0df1ac2fd697608",
-  "source_commit": "f5013cfc838179b9c9c9275cebf508c75d9d84d4",
-  "automated_validation": "passed",
-  "notes": "Merge pull request #424 from oscarvogel/codex/pin-pyqt5libs-89"
+  "sha256": "807b7fddb06dee5efbb2105b0160484483e1fe8caa5e282aee6071eddca4c773",
+  "source_commit": "6253dddc41790d96a45755a49aaef20ea0ca91aa",
+  "notes": "Candidate pendiente de validacion en PC piloto.",
+  "changelog_notes": "informe de filas sin plan y corte del 14/12"
 }
