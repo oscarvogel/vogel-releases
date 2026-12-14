@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "ventaspy",
   "channel": "candidate",
-  "version": "2026.12.14.09.08.24",
-  "published_at": "2026-12-14T12:13:58Z",
+  "version": "2026.12.14.10.29.24",
+  "published_at": "2026-12-14T13:33:41Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/ventaspy-candidate/VentasPy_Setup.exe",
-  "sha256": "e48fc724f016a67e4c68705920f9aa0138daf02a6e23833beb53065192d9ea70",
-  "notes": "Compras: búsqueda y autocompletado de artículos, informe de carga en PDF y libro IVA compras con exportación para Portal IVA. Proveedores: cuenta corriente, imputación de comprobantes y órdenes de pago. Retenciones de Ganancias en las órdenes de pago, con constancia en PDF. Canal de actualizaciones candidata para el cliente de prueba.",
-  "source_commit": "508257331b32b00d20c5fe4f4e79f5b5ccfb5cfb",
-  "signature": "t2CzuYowx6uJwQGlLUv0xQ1GgEy1Yaw1tALw6q5nCsvoK2iKUKXQtZSRB6KhBqL9XgYz25WHmMIbtpl1psD9Bg=="
+  "sha256": "f03940f60a0e43bfca89119520be180d1a5ec5e20ffc73f950c83f25a4ce4ffa",
+  "notes": "Compras: búsqueda y autocompletado de artículos, informe de carga en PDF y libro IVA compras con exportación para Portal IVA. Proveedores: cuenta corriente, imputación de comprobantes y órdenes de pago. Retenciones de Ganancias en las órdenes de pago, con constancia en PDF. Nueva pantalla «Canal de actualizaciones» (administrador) para elegir producción o candidata. Los menús se leen bien con Windows en modo oscuro.",
+  "source_commit": "78d75a5c45487729c443bc36f5b4c1e041c71522",
+  "signature": "PglJr92Sfdghi8MIFVv9TGVYAaZ2ll240ISn0sGlSA8i5kAnDeaG4DHMJxnMRFFyeIXHrtf7pDG9CVfjW9TQDw=="
 }
