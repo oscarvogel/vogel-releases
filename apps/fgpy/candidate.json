@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "candidate",
-  "version": "2026.12.14.10.14.06",
-  "published_at": "2026-12-14T10:16:42Z",
+  "version": "2026.12.14.10.16.16",
+  "published_at": "2026-12-14T10:27:42Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-  "sha256": "b412f08115b17f211611b54b9152ed125f40e79091f8ba63f5a34cec57798e0d",
+  "sha256": "d38cee6426c546de9b8ee1941714990909e4d8411e4fb334a27c446c63a4ac16",
   "source_commit": "f5013cfc838179b9c9c9275cebf508c75d9d84d4",
-  "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "Actualizaciones varias del sistema."
+  "automated_validation": "passed",
+  "notes": "Merge pull request #424 from oscarvogel/codex/pin-pyqt5libs-89"
 }
