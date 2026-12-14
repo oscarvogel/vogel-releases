@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "forestal",
   "channel": "candidate",
-  "version": "2026.12.14.10.18.22",
-  "published_at": "2026-12-14T10:21:40Z",
+  "version": "2026.12.14.10.28.03",
+  "published_at": "2026-12-14T10:33:57Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-  "sha256": "54bafeb0877afb36c2e3e55a1276787b1cac51bbdb0a0e8834b7c2cddec6c123",
+  "sha256": "c66fb4d02794804fe9aaf663c916dbfdf3bc8c8fe48d1034b0df1ac2fd697608",
   "source_commit": "f5013cfc838179b9c9c9275cebf508c75d9d84d4",
-  "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "Actualizaciones varias del sistema."
+  "automated_validation": "passed",
+  "notes": "Merge pull request #424 from oscarvogel/codex/pin-pyqt5libs-89"
 }
