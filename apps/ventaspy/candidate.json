@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "ventaspy",
   "channel": "candidate",
-  "version": "2026.12.14.10.29.24",
-  "published_at": "2026-12-14T13:33:41Z",
+  "version": "20261215.164036",
+  "published_at": "2026-12-15T19:43:43Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/ventaspy-candidate/VentasPy_Setup.exe",
-  "sha256": "f03940f60a0e43bfca89119520be180d1a5ec5e20ffc73f950c83f25a4ce4ffa",
-  "notes": "Compras: búsqueda y autocompletado de artículos, informe de carga en PDF y libro IVA compras con exportación para Portal IVA. Proveedores: cuenta corriente, imputación de comprobantes y órdenes de pago. Retenciones de Ganancias en las órdenes de pago, con constancia en PDF. Nueva pantalla «Canal de actualizaciones» (administrador) para elegir producción o candidata. Los menús se leen bien con Windows en modo oscuro.",
-  "source_commit": "78d75a5c45487729c443bc36f5b4c1e041c71522",
-  "signature": "PglJr92Sfdghi8MIFVv9TGVYAaZ2ll240ISn0sGlSA8i5kAnDeaG4DHMJxnMRFFyeIXHrtf7pDG9CVfjW9TQDw=="
+  "sha256": "8c8bbfe495c011bac3b5458c23926a219fc2c1535f84e2591b489e4d9900db8b",
+  "notes": "Usuarios y permisos: alta y baja de usuarios, clave temporal, desbloqueo y permisos por usuario. Auditoría: consulta con filtros, detalle antes/después, verificación de integridad y exportación a Excel y PDF. Libro IVA ventas unificado por origen con exportación para Portal IVA. Barra lateral con módulo Operaciones. Stock y precios: edición de precios de venta y grabado solo de los artículos modificados. Versión con formato AAAAMMDD.HHMMSS.",
+  "source_commit": "880634697b34f52fe15585358764e9e82c054cb8",
+  "signature": "EFd07w5QbiglCc8LH6mKconijsMx9Nx3X/yIo8S8oPmlo8zvNAK8gZ1NvmMhTMLdo+dtSyVgO94MNmJY1vsNBQ=="
 }
