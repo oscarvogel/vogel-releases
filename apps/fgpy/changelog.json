@@ -253,6 +253,13 @@
       "notes": [
         "recuperar la conexion a la base cuando queda cortada (#426)"
       ]
+    },
+    {
+      "version": "2026.12.15.14.47.37",
+      "published_at": "2026-12-15T14:55:19Z",
+      "notes": [
+        "avisar solicitudes del taller a administracion (#399)"
+      ]
     }
   ]
 }

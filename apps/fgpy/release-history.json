@@ -257,6 +257,14 @@
       "timestamp": "2026-12-15T13:12:51Z",
       "actor": "oscarvogel",
       "run_id": "49548081272"
+    },
+    {
+      "action": "promote_candidate",
+      "version": "2026.12.15.14.47.37",
+      "sha256": "a3d5eaf1e768a79c0ae14634a099397b4f8e2d4d175d2dc0db773105a4f1455f",
+      "timestamp": "2026-12-15T14:55:19Z",
+      "actor": "oscarvogel",
+      "run_id": "49568870407"
     }
   ]
 }
