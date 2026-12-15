@@ -290,6 +290,13 @@
       "notes": [
         "proponer OS pendiente con faltantes y roturas detectados por IA"
       ]
+    },
+    {
+      "version": "2026.12.15.12.23.52",
+      "published_at": "2026-12-15T13:15:31Z",
+      "notes": [
+        "recuperar la conexion a la base cuando queda cortada (#426)"
+      ]
     }
   ]
 }

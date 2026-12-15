@@ -2,11 +2,11 @@
   "schema_version": 1,
   "app_id": "forestal",
   "channel": "latest",
-  "version": "2026.12.14.19.25.48",
-  "published_at": "2026-12-14T19:35:31Z",
+  "version": "2026.12.15.12.23.52",
+  "published_at": "2026-12-15T13:15:31Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/latest/Forestal_Produccion_Setup.exe",
-  "sha256": "4d40a33af55b52132cc476daa045fda5ab27d4e3707811e7ecfa7b0f7e91bd0f",
-  "source_commit": "7698d4e94bc7de31f1f23a0440c6a1f9652aecc9",
-  "notes": "proponer OS pendiente con faltantes y roturas detectados por IA"
+  "sha256": "3c8c794442f69205125b7e644084b4b870bacc12f3417b850118f2ee3280cd45",
+  "source_commit": "c5693397ca8022860a667ec66987700b5f5c920a",
+  "notes": "recuperar la conexion a la base cuando queda cortada (#426)"
 }
