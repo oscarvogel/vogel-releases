@@ -2,11 +2,11 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "previous",
-  "version": "2026.12.11.16.51.47",
-  "published_at": "2026-12-11T17:05:12Z",
+  "version": "2026.12.14.19.20.22",
+  "published_at": "2026-12-14T19:34:33Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/previous/FGPY_Produccion_Setup.exe",
-  "sha256": "09524b5deaabc8e52b279d0e3f1c8ee03e92fa0b89e9cf2a9a78fa330fe240d5",
-  "source_commit": "152da957ba5c089b88771b487430c75d1f29df2c",
-  "notes": "marcar preventivo por defecto y preguntar cierre al crear la OS"
+  "sha256": "203b08ddfa2b36104bc4aa39662da87403435209098468f2e2e92fffa59aee93",
+  "source_commit": "7698d4e94bc7de31f1f23a0440c6a1f9652aecc9",
+  "notes": "proponer OS pendiente con faltantes y roturas detectados por IA"
 }
