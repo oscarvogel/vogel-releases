@@ -304,6 +304,13 @@
       "notes": [
         "avisar solicitudes del taller a administracion (#399)"
       ]
+    },
+    {
+      "version": "2026.12.16.13.19.54",
+      "published_at": "2026-12-16T13:28:01Z",
+      "notes": [
+        "generar y abrir el PDF al cerrar la OS"
+      ]
     }
   ]
 }

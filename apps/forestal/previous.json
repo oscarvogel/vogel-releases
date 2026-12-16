@@ -2,11 +2,11 @@
   "schema_version": 1,
   "app_id": "forestal",
   "channel": "previous",
-  "version": "2026.12.15.12.23.52",
-  "published_at": "2026-12-15T13:15:31Z",
+  "version": "2026.12.15.14.52.01",
+  "published_at": "2026-12-15T14:56:05Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/previous/Forestal_Produccion_Setup.exe",
-  "sha256": "3c8c794442f69205125b7e644084b4b870bacc12f3417b850118f2ee3280cd45",
-  "source_commit": "c5693397ca8022860a667ec66987700b5f5c920a",
-  "notes": "recuperar la conexion a la base cuando queda cortada (#426)"
+  "sha256": "7923d97d847e5a5d1997f3818a3adb83ca4cafde17d26c409547d2126a0dfede",
+  "source_commit": "6cc75eeb1a095f94c0113897bbf224cbd9a1acc8",
+  "notes": "avisar solicitudes del taller a administracion (#399)"
 }
