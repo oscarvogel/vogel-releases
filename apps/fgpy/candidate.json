@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "candidate",
-  "version": "2026.12.16.13.14.55",
-  "published_at": "2026-12-16T13:18:17Z",
+  "version": "2026.12.16.16.37.41",
+  "published_at": "2026-12-16T16:42:01Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-  "sha256": "cc56ed8dd1e0782ad166444435bb9d8bbbbdaecba6514fa506cbdd3cb9795870",
-  "source_commit": "92fcbfbeb620473457a00bb180d648bb09c168e8",
+  "sha256": "e198b025061af8df92441d40a28b799c378ae99aa8aa843128a26aece77d2b21",
+  "source_commit": "71575af96d65e86959e3716e0315d915804340aa",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "generar y abrir el PDF al cerrar la OS"
+  "changelog_notes": "abrir el PDF al guardar la OS aunque no se cierre"
 }
