@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "ventaspy",
   "channel": "candidate",
-  "version": "20261215.172955",
-  "published_at": "2026-12-15T20:33:13Z",
+  "version": "20261216.174122",
+  "published_at": "2026-12-16T20:45:48Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/ventaspy-candidate/VentasPy_Setup.exe",
-  "sha256": "372a9be91448252ecb50a892cab733a7d7b4220dfc1bdcda1e17fbe666208437",
-  "notes": "Usuarios y permisos: alta y baja de usuarios, clave temporal, desbloqueo y permisos por usuario. Auditoría: consulta con filtros, detalle antes/después, verificación de integridad y exportación a Excel y PDF. Parámetros del sistema: pantalla para consultar y editar los parámetros. Libro IVA ventas unificado por origen con exportación para Portal IVA. Barra lateral con módulo Operaciones. Stock y precios: edición de precios de venta y grabado solo de los artículos modificados. Versión con formato AAAAMMDD.HHMMSS.",
-  "source_commit": "f7d6a6f4c227cae3da7b3b80fda1750b9ffb1411",
-  "signature": "FG/RxdD64uWHEXqrkQS08aElsYjc1zgtVDC1XCGSwcjS0b6tG/S7zKgu5nJ/R+y/FC708MWqCpim7J5lU6HJAw=="
+  "sha256": "7b37b986799779ca4b136f7eb97f135fdcfe21a647f032306be9d66e0e0a9da8",
+  "notes": "Compras con punto de venta de 5 dígitos en facturas de proveedores. Proveedores: cuenta corriente, imputación y órdenes de pago. Retenciones de Ganancias configurables en las órdenes de pago. Libro IVA compras y exportación para Portal IVA. Libro IVA ventas unificado por origen y exportación para Portal IVA. Usuarios y permisos, auditoría y parámetros del sistema. Canal de actualizaciones producción/candidata. Barra lateral con módulo Operaciones. Stock y precios: edición de precios de venta y grabado solo de los artículos modificados. Tema legible en modo oscuro y versión con formato AAAAMMDD.HHMMSS.",
+  "source_commit": "0800ec2079af8a573afe0e867d322bed59f12879",
+  "signature": "py8qOpQaK6/mTqwrYGXEkl6jYWgDpIBfffqi0L90tcUVgsbI22gugJ61Ans8ejYsm0iqgnsBmjG8vnCzMFmrAg=="
 }
