@@ -311,6 +311,13 @@
       "notes": [
         "generar y abrir el PDF al cerrar la OS"
       ]
+    },
+    {
+      "version": "2026.12.16.16.43.21",
+      "published_at": "2026-12-16T16:49:15Z",
+      "notes": [
+        "abrir el PDF al guardar la OS aunque no se cierre"
+      ]
     }
   ]
 }
