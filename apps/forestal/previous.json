@@ -1,12 +1,12 @@
 {
-  "schema_version": 1,
-  "app_id": "forestal",
-  "channel": "previous",
-  "version": "2026.12.16.13.19.54",
-  "published_at": "2026-12-16T13:28:01Z",
-  "mandatory": false,
-  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/previous/Forestal_Produccion_Setup.exe",
-  "sha256": "33c587a7de3678e4e84f7c72b8660f6f268192f9257dce08fbad9faeb030e536",
-  "source_commit": "92fcbfbeb620473457a00bb180d648bb09c168e8",
-  "notes": "generar y abrir el PDF al cerrar la OS"
+    "schema_version":  1,
+    "app_id":  "forestal",
+    "channel":  "previous",
+    "version":  "2026.12.16.16.43.21",
+    "published_at":  "2026-12-16T16:49:15Z",
+    "mandatory":  false,
+    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/previous/Forestal_Produccion_Setup.exe",
+    "sha256":  "2a239d08478268fc446360beaf72aef337a5cd8141c5b77ad0b74141a2680520",
+    "source_commit":  "71575af96d65e86959e3716e0315d915804340aa",
+    "notes":  "abrir el PDF al guardar la OS aunque no se cierre"
 }
