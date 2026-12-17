@@ -326,6 +326,14 @@
                                        "enviar neumaticos a proveedor desde el chat del Asistente IA con comprobante PDF",
                                        "elegir por numero el proveedor si hay varios con el mismo nombre"
                                    ]
+                     },
+                     {
+                         "version":  "2026.12.17.19.37.38",
+                         "published_at":  "2026-12-17T20:02:16Z",
+                         "notes":  [
+                                       "dar de alta un neumatico desde el chat del Asistente IA con ventana de alta y saludo personalizado",
+                                       "mejoras en la ventana de alta: proveedor seleccionable y Punto de venta junto al Numero"
+                                   ]
                      }
                  ]
 }
