@@ -1,12 +1,12 @@
 {
-  "schema_version": 1,
-  "app_id": "fgpy",
-  "channel": "previous",
-  "version": "2026.12.15.12.19.26",
-  "published_at": "2026-12-15T13:12:51Z",
-  "mandatory": false,
-  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/previous/FGPY_Produccion_Setup.exe",
-  "sha256": "a4b0c65d3f58a7decf3f8aced7dda05a254842c3d474766a0f18c08971223ca4",
-  "source_commit": "c5693397ca8022860a667ec66987700b5f5c920a",
-  "notes": "recuperar la conexion a la base cuando queda cortada (#426)"
+    "schema_version":  1,
+    "app_id":  "fgpy",
+    "channel":  "previous",
+    "version":  "2026.12.15.14.47.37",
+    "published_at":  "2026-12-15T14:55:19Z",
+    "mandatory":  false,
+    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/previous/FGPY_Produccion_Setup.exe",
+    "sha256":  "a3d5eaf1e768a79c0ae14634a099397b4f8e2d4d175d2dc0db773105a4f1455f",
+    "source_commit":  "6cc75eeb1a095f94c0113897bbf224cbd9a1acc8",
+    "notes":  "avisar solicitudes del taller a administracion (#399)"
 }
