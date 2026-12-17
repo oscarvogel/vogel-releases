@@ -1,12 +1,13 @@
 {
-  "schema_version": 1,
-  "app_id": "forestal",
-  "channel": "latest",
-  "version": "2026.12.16.16.43.21",
-  "published_at": "2026-12-16T16:49:15Z",
-  "mandatory": false,
-  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/latest/Forestal_Produccion_Setup.exe",
-  "sha256": "2a239d08478268fc446360beaf72aef337a5cd8141c5b77ad0b74141a2680520",
-  "source_commit": "71575af96d65e86959e3716e0315d915804340aa",
-  "notes": "abrir el PDF al guardar la OS aunque no se cierre"
+    "schema_version":  1,
+    "app_id":  "forestal",
+    "channel":  "latest",
+    "version":  "2026.12.17.16.26.21",
+    "published_at":  "2026-12-17T16:38:21Z",
+    "mandatory":  false,
+    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/Forestal_Produccion_Setup.exe",
+    "sha256":  "9b33690ebb05d8df7c255152f282faa2eabd1c627fb0367d6d93d760f6fcdf81",
+    "source_commit":  "eb4918601c00a7dd1bdce9a137085b2df3e29f16",
+    "automated_validation":  "passed",
+    "notes":  "enviar neumaticos a proveedor desde el chat del Asistente IA con comprobante PDF elegir por numero el proveedor si hay varios con el mismo nombre"
 }
