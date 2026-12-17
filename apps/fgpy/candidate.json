@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "candidate",
-    "version":  "2026.12.17.19.31.57",
-    "published_at":  "2026-12-17T19:37:33Z",
+    "version":  "2026.12.17.21.06.41",
+    "published_at":  "2026-12-17T21:11:41Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-    "sha256":  "3331d53d8be1bc96f2c32dad02fe9d3e9e0427864195a548263f98fac25d2fee",
-    "source_commit":  "8f42f3ef3fa315184dbb78ae69bdd4f9d2db2025",
+    "sha256":  "c38490eb9005c4f9985a852da6c84b3416e54e93e344ee92f7c17790be86536b",
+    "source_commit":  "f6fb42a06ccc2fb42c784d2ac402c50bd60cbac8",
     "automated_validation":  "passed",
-    "notes":  "feat(asistente): alta de neumatico en ventana y saludo personalizado"
+    "notes":  "feat(asistente): consultar ordenes de servicio con filtros y detalle"
 }
