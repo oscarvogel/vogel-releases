@@ -1,13 +1,13 @@
 {
-  "schema_version": 1,
-  "app_id": "fgpy",
-  "channel": "candidate",
-  "version": "2026.12.16.16.37.41",
-  "published_at": "2026-12-16T16:42:01Z",
-  "mandatory": false,
-  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-  "sha256": "e198b025061af8df92441d40a28b799c378ae99aa8aa843128a26aece77d2b21",
-  "source_commit": "71575af96d65e86959e3716e0315d915804340aa",
-  "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "abrir el PDF al guardar la OS aunque no se cierre"
+    "schema_version":  1,
+    "app_id":  "fgpy",
+    "channel":  "candidate",
+    "version":  "2026.12.17.16.19.54",
+    "published_at":  "2026-12-17T16:26:10Z",
+    "mandatory":  false,
+    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
+    "sha256":  "747b3c4eeee0f554402f38de88c0512bbdd659e945718fc1677efeed5d431bc1",
+    "source_commit":  "eb4918601c00a7dd1bdce9a137085b2df3e29f16",
+    "automated_validation":  "passed",
+    "notes":  "feat(asistente): seleccion numerada generica de candidatos (#430)"
 }
