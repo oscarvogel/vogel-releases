@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "candidate",
-    "version":  "2026.12.18.17.15.00",
-    "published_at":  "2026-12-18T17:21:10Z",
+    "version":  "2026.12.18.18.02.32",
+    "published_at":  "2026-12-18T18:05:21Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-    "sha256":  "73060c099489fb36f75a0eee807bfe180dfd17013c7d1e1da7df064d1439660e",
-    "source_commit":  "14602f59b76d246971f79a1c38dca061a725d899",
+    "sha256":  "023536eff4631fa089f90b82b3024e456a9f78b9c9ebfd2f2d5b1f872db450ae",
+    "source_commit":  "38d2917bb3f1a9cf50925e17f024af9ea68a0b37",
     "automated_validation":  "passed",
-    "notes":  "Merge branch \u0027codex/asistente-alta-agregar-neumatico\u0027"
+    "notes":  "fix(neumaticos): permitir dar de alta un neumatico cuyo numero solo esta en el historico"
 }
