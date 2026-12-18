@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "previous",
-    "version":  "2026.12.17.21.06.41",
-    "published_at":  "2026-12-17T21:21:00Z",
+    "version":  "2026.12.18.11.07.57",
+    "published_at":  "2026-12-18T11:22:32Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/previous/FGPY_Produccion_Setup.exe",
-    "sha256":  "c38490eb9005c4f9985a852da6c84b3416e54e93e344ee92f7c17790be86536b",
-    "source_commit":  "f6fb42a06ccc2fb42c784d2ac402c50bd60cbac8",
+    "sha256":  "74dafee49bcfd507818168862d87029421f99bf417d0bc47ff87b6bccd603997",
+    "source_commit":  "76c887c47aa1e4336b006321d64b62b4279765e0",
     "automated_validation":  "passed",
-    "notes":  "consultar ordenes de servicio desde el chat del Asistente IA con filtros y detalle completo ver mecanico, proveedor, checklist, adjuntos, historial y repuestos de una orden de servicio"
+    "notes":  "Administracion del Asistente IA: nueva pantalla solo para administradores con consumo de tokens, costo estimado, filtros, exportacion CSV y preguntas a la IA sobre lo que se ve. El Asistente IA mide los tokens consumidos al analizar fotos en preventivos y correctivos, agrupados por carga. Boton Administracion IA en el dashboard y el Inicio, visible solo para administradores."
 }
