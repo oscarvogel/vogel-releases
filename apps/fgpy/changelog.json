@@ -277,6 +277,13 @@
                                        "El Asistente IA mide los tokens consumidos al analizar fotos en preventivos y correctivos, agrupados por carga.",
                                        "Boton Administracion IA en el dashboard y el Inicio, visible solo para administradores."
                                    ]
+                     },
+                     {
+                         "version":  "2026.12.18.17.59.18",
+                         "published_at":  "2026-12-18T18:10:32Z",
+                         "notes":  [
+                                       "Ahora se puede dar de alta un neumatico cuyo numero de fuego figura solo en el historico del corte."
+                                   ]
                      }
                  ]
 }
