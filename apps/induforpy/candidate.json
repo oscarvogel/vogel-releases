@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "app_id": "induforpy",
+  "channel": "candidate",
+  "version": "20261218.163024",
+  "published_at": "2026-12-18T19:35:49Z",
+  "mandatory": false,
+  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/induforpy-candidate/InduForPy_Setup.exe",
+  "sha256": "14cbdf76fbb2f17c44dc53f50734f114359249008824b1afd829a6206e6ec18e",
+  "notes": "Primera versión con actualizador automático y publicación en vogel-releases.",
+  "source_commit": "05d93a93fb4289cd1b53e4f2106645568ae0da9a",
+  "signature": "g4R6k7ngRu8TtqVNKs7jwuqDABVarKWWd5O7OrUFNMV8DBCMkBCxggjTOKbSm/OnOEyjtm0dS7E8RvqaBG5vDA=="
+}
