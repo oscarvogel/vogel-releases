@@ -291,6 +291,13 @@
                          "notes":  [
                                        "El sistema ahora busca actualizaciones cada media hora y las descarga en segundo plano. Al cerrar se instala solo, o con Instalar ahora se instala y vuelve a abrir."
                                    ]
+                     },
+                     {
+                         "version":  "2026.12.18.19.16.16",
+                         "published_at":  "2026-12-18T19:29:29Z",
+                         "notes":  [
+                                       "feat(mantenimiento): notificar por WhatsApp la orden de servicio ademas del correo (#439)"
+                                   ]
                      }
                  ]
 }
