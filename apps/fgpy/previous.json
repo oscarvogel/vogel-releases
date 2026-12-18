@@ -2,11 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "previous",
-    "version":  "2026.12.15.14.47.37",
-    "published_at":  "2026-12-15T14:55:19Z",
+    "version":  "2026.12.17.21.06.41",
+    "published_at":  "2026-12-17T21:21:00Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/previous/FGPY_Produccion_Setup.exe",
-    "sha256":  "a3d5eaf1e768a79c0ae14634a099397b4f8e2d4d175d2dc0db773105a4f1455f",
-    "source_commit":  "6cc75eeb1a095f94c0113897bbf224cbd9a1acc8",
-    "notes":  "avisar solicitudes del taller a administracion (#399)"
+    "sha256":  "c38490eb9005c4f9985a852da6c84b3416e54e93e344ee92f7c17790be86536b",
+    "source_commit":  "f6fb42a06ccc2fb42c784d2ac402c50bd60cbac8",
+    "automated_validation":  "passed",
+    "notes":  "consultar ordenes de servicio desde el chat del Asistente IA con filtros y detalle completo ver mecanico, proveedor, checklist, adjuntos, historial y repuestos de una orden de servicio"
 }
