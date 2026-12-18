@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "candidate",
-    "version":  "2026.12.18.18.29.34",
-    "published_at":  "2026-12-18T18:32:41Z",
+    "version":  "2026.12.18.19.19.31",
+    "published_at":  "2026-12-18T19:23:12Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-    "sha256":  "3992cf22e8d20d25a83f858b9eac3eea6035cb284778936ee5ff485a3b563629",
-    "source_commit":  "a1c9becc09da4f4f051ba5983c1434e873058d2a",
+    "sha256":  "1eba51b8ee1ba1c237f71599c08012638cd807a273bb735d3de1c46971d98cf8",
+    "source_commit":  "ddb045ab599b4d0bcca5da0bdb7b790fa541a9f0",
     "automated_validation":  "passed",
-    "notes":  "feat(actualizador): busqueda periodica en segundo plano e instalacion silenciosa al cerrar"
+    "notes":  "feat(mantenimiento): notificar por WhatsApp la orden de servicio ademas del correo (#439)"
 }
