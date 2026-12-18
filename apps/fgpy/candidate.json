@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "candidate",
-    "version":  "2026.12.18.17.59.18",
-    "published_at":  "2026-12-18T18:02:25Z",
+    "version":  "2026.12.18.18.26.29",
+    "published_at":  "2026-12-18T18:29:27Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-    "sha256":  "ae05dc906a0266a4bbb3aab742169616c9a38933adf132bdcf90c886440e3a3d",
-    "source_commit":  "38d2917bb3f1a9cf50925e17f024af9ea68a0b37",
+    "sha256":  "f804fa0dd2be83f2c21512659e65d473b0ce6b3f7c4174cd8075a0cd7145d35d",
+    "source_commit":  "a1c9becc09da4f4f051ba5983c1434e873058d2a",
     "automated_validation":  "passed",
-    "notes":  "fix(neumaticos): permitir dar de alta un neumatico cuyo numero solo esta en el historico"
+    "notes":  "feat(actualizador): busqueda periodica en segundo plano e instalacion silenciosa al cerrar"
 }
