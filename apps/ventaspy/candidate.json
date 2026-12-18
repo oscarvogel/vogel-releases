@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "ventaspy",
   "channel": "candidate",
-  "version": "20261218.112123",
-  "published_at": "2026-12-18T14:25:00Z",
+  "version": "20261218.154513",
+  "published_at": "2026-12-18T18:48:33Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/ventaspy-candidate/VentasPy_Setup.exe",
-  "sha256": "30d930104f899ce634a7c10ceabf7643f00de5315cb9c73a394b86afc75127e5",
-  "notes": "Movimientos de articulos: filtro por rango de fechas y opciones Solo compras, Solo ventas o Ambos. Informe de retenciones practicadas por periodo.",
-  "source_commit": "1aaf35a04eb696d4a76c45bf7d9e8d0315eff841",
-  "signature": "eJWdrORcNjxnw4NvpwfBi061DkGVj8terjpRq3JCZzvJcSUv38h3tDXa4Sd4XkMWNgHmwD9W6MOkANoT/AMsCQ=="
+  "sha256": "9ab1d936cffe86d62dac0a5526b58abdf83e12cd17a5f26afbd95fd5a4e2d205",
+  "notes": "Diseño nuevo y profesional en la factura: colores de Vogel Consultoría, tipografía Inter, paginación real en A4/A5 para que ninguna factura larga se corte, y el cierre completo (totales, transparencia fiscal y QR) al pie de la hoja. El tema visual se puede ajustar por empresa desde Parámetros.",
+  "source_commit": "11979beebc715700a8ebf95e0bd94d0590e28d45",
+  "signature": "/R9i3dkhxWiz1oIJyfy4NP2EDbNs09/WssumniNngt/MZw/KEIYkTFjxUM4zyJO1dWggUu6spIk05rRoFiOnDA=="
 }
