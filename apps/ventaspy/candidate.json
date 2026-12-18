@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "ventaspy",
   "channel": "candidate",
-  "version": "20261218.162941",
-  "published_at": "2026-12-18T19:33:38Z",
+  "version": "20261218.173957",
+  "published_at": "2026-12-18T20:44:25Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/ventaspy-candidate/VentasPy_Setup.exe",
-  "sha256": "867c2b40e7a3ae9f4da8bad17023fd8592a050ea9a37e644627becb45cff535b",
-  "notes": "La copia de seguridad que se hace al actualizar la base ahora se puede guardar en la carpeta que se configure en Parámetros (carpetabackup); si queda vacía, se sigue usando la carpeta de siempre. Incluye el rediseño profesional de la factura B de la candidata anterior.",
-  "source_commit": "32b9d45646b5dcb0fd5f0501d8097dd516ad8325",
-  "signature": "fh5d0YMobciFEDAm2cBOHE7B/lB+vBCb4tYh6Wn36uzStGLaikiwi4DXBMgtFQ4I+Nparp3Yr1ApQNl4/bLwDA=="
+  "sha256": "1c3ede0d6f398c98e975911aa877e0a59f8ac3420c5bf7356122b9a63de5b49a",
+  "notes": "Importación de lista compuesta: un solo Excel con todos los proveedores (proveedor, ganancia e IVA por fila). La lista individual de siempre sigue funcionando igual.",
+  "source_commit": "647e5ea6fefd375bdfccdd9ed0017660bee1db0b",
+  "signature": "YSTZ0butwJAjpbGLqnZOGExhaVzdKzC/ttckwxFmvpAppre6TcAO7FfJORUU8fIyJQ+iVkxj0HGt+MydashTAg=="
 }
