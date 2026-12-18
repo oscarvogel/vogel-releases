@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "latest",
-    "version":  "2026.12.18.18.26.29",
-    "published_at":  "2026-12-18T18:36:52Z",
+    "version":  "2026.12.18.19.16.16",
+    "published_at":  "2026-12-18T19:29:29Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/FGPY_Produccion_Setup.exe",
-    "sha256":  "f804fa0dd2be83f2c21512659e65d473b0ce6b3f7c4174cd8075a0cd7145d35d",
-    "source_commit":  "a1c9becc09da4f4f051ba5983c1434e873058d2a",
+    "sha256":  "3901d1425e6c44129821897bad59ef4ebfe861a9240d0cf4515cf02f37d9197d",
+    "source_commit":  "ddb045ab599b4d0bcca5da0bdb7b790fa541a9f0",
     "automated_validation":  "passed",
-    "notes":  "El sistema ahora busca actualizaciones cada media hora y las descarga en segundo plano. Al cerrar se instala solo, o con Instalar ahora se instala y vuelve a abrir."
+    "notes":  "feat(mantenimiento): notificar por WhatsApp la orden de servicio ademas del correo (#439)"
 }
