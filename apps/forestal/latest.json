@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "latest",
-    "version":  "2026.12.18.18.29.34",
-    "published_at":  "2026-12-18T18:39:21Z",
+    "version":  "2026.12.18.19.19.31",
+    "published_at":  "2026-12-18T19:34:14Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/Forestal_Produccion_Setup.exe",
-    "sha256":  "3992cf22e8d20d25a83f858b9eac3eea6035cb284778936ee5ff485a3b563629",
-    "source_commit":  "a1c9becc09da4f4f051ba5983c1434e873058d2a",
+    "sha256":  "1eba51b8ee1ba1c237f71599c08012638cd807a273bb735d3de1c46971d98cf8",
+    "source_commit":  "ddb045ab599b4d0bcca5da0bdb7b790fa541a9f0",
     "automated_validation":  "passed",
-    "notes":  "El sistema ahora busca actualizaciones cada media hora y las descarga en segundo plano. Al cerrar se instala solo, o con Instalar ahora se instala y vuelve a abrir."
+    "notes":  "Ahora tambien avisa por WhatsApp cuando se graba una orden de servicio o cambia de estado (solo a usuarios con numero cargado, ademas del correo)."
 }
