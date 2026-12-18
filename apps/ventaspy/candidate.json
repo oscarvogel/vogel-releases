@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "ventaspy",
   "channel": "candidate",
-  "version": "20261216.174122",
-  "published_at": "2026-12-16T20:45:48Z",
+  "version": "20261218.112123",
+  "published_at": "2026-12-18T14:25:00Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/ventaspy-candidate/VentasPy_Setup.exe",
-  "sha256": "7b37b986799779ca4b136f7eb97f135fdcfe21a647f032306be9d66e0e0a9da8",
-  "notes": "Compras con punto de venta de 5 dígitos en facturas de proveedores. Proveedores: cuenta corriente, imputación y órdenes de pago. Retenciones de Ganancias configurables en las órdenes de pago. Libro IVA compras y exportación para Portal IVA. Libro IVA ventas unificado por origen y exportación para Portal IVA. Usuarios y permisos, auditoría y parámetros del sistema. Canal de actualizaciones producción/candidata. Barra lateral con módulo Operaciones. Stock y precios: edición de precios de venta y grabado solo de los artículos modificados. Tema legible en modo oscuro y versión con formato AAAAMMDD.HHMMSS.",
-  "source_commit": "0800ec2079af8a573afe0e867d322bed59f12879",
-  "signature": "py8qOpQaK6/mTqwrYGXEkl6jYWgDpIBfffqi0L90tcUVgsbI22gugJ61Ans8ejYsm0iqgnsBmjG8vnCzMFmrAg=="
+  "sha256": "30d930104f899ce634a7c10ceabf7643f00de5315cb9c73a394b86afc75127e5",
+  "notes": "Movimientos de articulos: filtro por rango de fechas y opciones Solo compras, Solo ventas o Ambos. Informe de retenciones practicadas por periodo.",
+  "source_commit": "1aaf35a04eb696d4a76c45bf7d9e8d0315eff841",
+  "signature": "eJWdrORcNjxnw4NvpwfBi061DkGVj8terjpRq3JCZzvJcSUv38h3tDXa4Sd4XkMWNgHmwD9W6MOkANoT/AMsCQ=="
 }
