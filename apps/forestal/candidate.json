@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "candidate",
-    "version":  "2026.12.18.11.10.47",
-    "published_at":  "2026-12-18T11:13:25Z",
+    "version":  "2026.12.18.17.15.00",
+    "published_at":  "2026-12-18T17:21:10Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-    "sha256":  "f35df15f6aad214a90e6c2984ae38c7e6217cf1ca7e8e9a32a0d549a63964447",
-    "source_commit":  "76c887c47aa1e4336b006321d64b62b4279765e0",
+    "sha256":  "73060c099489fb36f75a0eee807bfe180dfd17013c7d1e1da7df064d1439660e",
+    "source_commit":  "14602f59b76d246971f79a1c38dca061a725d899",
     "automated_validation":  "passed",
-    "notes":  "feat(asistente): medir tokens de fotos IA en preventivo y correctivo (#438)"
+    "notes":  "Merge branch \u0027codex/asistente-alta-agregar-neumatico\u0027"
 }
