@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "candidate",
-    "version":  "2026.12.17.21.06.41",
-    "published_at":  "2026-12-17T21:11:41Z",
+    "version":  "2026.12.18.11.07.57",
+    "published_at":  "2026-12-18T11:10:39Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-    "sha256":  "c38490eb9005c4f9985a852da6c84b3416e54e93e344ee92f7c17790be86536b",
-    "source_commit":  "f6fb42a06ccc2fb42c784d2ac402c50bd60cbac8",
+    "sha256":  "74dafee49bcfd507818168862d87029421f99bf417d0bc47ff87b6bccd603997",
+    "source_commit":  "76c887c47aa1e4336b006321d64b62b4279765e0",
     "automated_validation":  "passed",
-    "notes":  "feat(asistente): consultar ordenes de servicio con filtros y detalle"
+    "notes":  "feat(asistente): medir tokens de fotos IA en preventivo y correctivo (#438)"
 }
