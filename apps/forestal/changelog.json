@@ -345,6 +345,13 @@
                                        "Boton Administracion IA en el dashboard y el Inicio, visible solo para administradores.",
                                        "Mantenimiento preventivo: las lecturas manuales legacy del equipo se usan cuando no hay lectura de su unidad primaria, sin mezclar horas con kilometros."
                                    ]
+                     },
+                     {
+                         "version":  "2026.12.18.18.02.32",
+                         "published_at":  "2026-12-18T18:13:13Z",
+                         "notes":  [
+                                       "Ahora se puede dar de alta un neumatico cuyo numero de fuego figura solo en el historico del corte."
+                                   ]
                      }
                  ]
 }
