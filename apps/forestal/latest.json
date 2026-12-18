@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "latest",
-    "version":  "2026.12.18.18.02.32",
-    "published_at":  "2026-12-18T18:13:13Z",
+    "version":  "2026.12.18.18.29.34",
+    "published_at":  "2026-12-18T18:39:21Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/Forestal_Produccion_Setup.exe",
-    "sha256":  "023536eff4631fa089f90b82b3024e456a9f78b9c9ebfd2f2d5b1f872db450ae",
-    "source_commit":  "38d2917bb3f1a9cf50925e17f024af9ea68a0b37",
+    "sha256":  "3992cf22e8d20d25a83f858b9eac3eea6035cb284778936ee5ff485a3b563629",
+    "source_commit":  "a1c9becc09da4f4f051ba5983c1434e873058d2a",
     "automated_validation":  "passed",
-    "notes":  "Ahora se puede dar de alta un neumatico cuyo numero de fuego figura solo en el historico del corte."
+    "notes":  "El sistema ahora busca actualizaciones cada media hora y las descarga en segundo plano. Al cerrar se instala solo, o con Instalar ahora se instala y vuelve a abrir."
 }
