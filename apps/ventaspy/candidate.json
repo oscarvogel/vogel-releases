@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "ventaspy",
   "channel": "candidate",
-  "version": "20261218.154513",
-  "published_at": "2026-12-18T18:48:33Z",
+  "version": "20261218.162941",
+  "published_at": "2026-12-18T19:33:38Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/ventaspy-candidate/VentasPy_Setup.exe",
-  "sha256": "9ab1d936cffe86d62dac0a5526b58abdf83e12cd17a5f26afbd95fd5a4e2d205",
-  "notes": "Diseño nuevo y profesional en la factura: colores de Vogel Consultoría, tipografía Inter, paginación real en A4/A5 para que ninguna factura larga se corte, y el cierre completo (totales, transparencia fiscal y QR) al pie de la hoja. El tema visual se puede ajustar por empresa desde Parámetros.",
-  "source_commit": "11979beebc715700a8ebf95e0bd94d0590e28d45",
-  "signature": "/R9i3dkhxWiz1oIJyfy4NP2EDbNs09/WssumniNngt/MZw/KEIYkTFjxUM4zyJO1dWggUu6spIk05rRoFiOnDA=="
+  "sha256": "867c2b40e7a3ae9f4da8bad17023fd8592a050ea9a37e644627becb45cff535b",
+  "notes": "La copia de seguridad que se hace al actualizar la base ahora se puede guardar en la carpeta que se configure en Parámetros (carpetabackup); si queda vacía, se sigue usando la carpeta de siempre. Incluye el rediseño profesional de la factura B de la candidata anterior.",
+  "source_commit": "32b9d45646b5dcb0fd5f0501d8097dd516ad8325",
+  "signature": "fh5d0YMobciFEDAm2cBOHE7B/lB+vBCb4tYh6Wn36uzStGLaikiwi4DXBMgtFQ4I+Nparp3Yr1ApQNl4/bLwDA=="
 }
