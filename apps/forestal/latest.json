@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "latest",
-    "version":  "2026.12.19.11.59.20",
-    "published_at":  "2026-12-19T12:12:49Z",
+    "version":  "2026.12.19.13.21.31",
+    "published_at":  "2026-12-19T13:30:59Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/Forestal_Produccion_Setup.exe",
-    "sha256":  "3d54e119f1ebfd736e864e420c41dfe537394cdd55abe3916a01596448e05a17",
-    "source_commit":  "9d91c3c8b9ba5ae6f69c79c81ce795445a8004ff",
+    "sha256":  "55aa25cf541eac9eb426bac6c08c1346898c779f2f0744bb1501496e6a611933",
+    "source_commit":  "7fb0d00ff76fb6004307f850c8b9910629c2c86c",
     "automated_validation":  "passed",
-    "notes":  "El Asistente IA ahora explica por que un mantenimiento sigue vencido cruzando la orden, el plan y los ultimos trabajos, y como regularizarlo. Tambien responde preguntas largas contadas con tus propias palabras, sin reformularlas."
+    "notes":  "El Asistente IA ahora puede asentar un servicio ya realizado en una orden abierta, con vista previa y tu confirmacion antes de cerrarla. Tambien entiende preguntas largas contadas con tus propias palabras, sin reformularlas, y sigue sin responder preguntas genericas fuera del sistema."
 }
