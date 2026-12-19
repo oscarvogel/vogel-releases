@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "candidate",
-    "version":  "2026.12.19.13.21.31",
-    "published_at":  "2026-12-19T13:24:41Z",
+    "version":  "2026.12.19.13.49.18",
+    "published_at":  "2026-12-19T13:53:56Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-    "sha256":  "55aa25cf541eac9eb426bac6c08c1346898c779f2f0744bb1501496e6a611933",
-    "source_commit":  "7fb0d00ff76fb6004307f850c8b9910629c2c86c",
+    "sha256":  "423f32877b0d7cbb1f9e303c8556ae0153f0de0f6b15c1ae5539ac859ac6c441",
+    "source_commit":  "4744f69bd6b56afe6b865ca3997f44faea5c8443",
     "automated_validation":  "passed",
-    "notes":  "fix(asistente): preguntas largas, expansion de terminos y alcance solo sistema"
+    "notes":  "fix(asistente): seguimiento de orden en el prompt del planificador"
 }
