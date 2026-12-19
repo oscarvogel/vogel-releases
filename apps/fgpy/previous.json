@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "previous",
-    "version":  "2026.12.18.19.16.16",
-    "published_at":  "2026-12-18T19:29:29Z",
+    "version":  "2026.12.19.13.54.06",
+    "published_at":  "2026-12-19T14:07:34Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/previous/FGPY_Produccion_Setup.exe",
-    "sha256":  "3901d1425e6c44129821897bad59ef4ebfe861a9240d0cf4515cf02f37d9197d",
-    "source_commit":  "ddb045ab599b4d0bcca5da0bdb7b790fa541a9f0",
+    "sha256":  "da66c10aea34fe0ac3904933f7007be8530a0c90bf3a65f1e9f6ef855faa71e3",
+    "source_commit":  "4744f69bd6b56afe6b865ca3997f44faea5c8443",
     "automated_validation":  "passed",
-    "notes":  "feat(mantenimiento): notificar por WhatsApp la orden de servicio ademas del correo (#439)"
+    "notes":  "El asistente ahora retoma el contexto de la conversacion: si preguntas por esa orden, consulta esa orden y no la lista generica de estados. Tambien explica como crear una orden de servicio desde cero y como dar de alta un equipo nuevo en el sistema."
 }
