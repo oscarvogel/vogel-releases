@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "latest",
-    "version":  "2026.12.19.13.54.06",
-    "published_at":  "2026-12-19T14:07:34Z",
+    "version":  "2026.12.19.14.33.55",
+    "published_at":  "2026-12-19T14:44:46Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/FGPY_Produccion_Setup.exe",
-    "sha256":  "da66c10aea34fe0ac3904933f7007be8530a0c90bf3a65f1e9f6ef855faa71e3",
-    "source_commit":  "4744f69bd6b56afe6b865ca3997f44faea5c8443",
+    "sha256":  "b78f3ed7dee3ef3025edc63f1c42a802eccbee2b60afb741245269a189633bfb",
+    "source_commit":  "0419323fdbe69315ea746e0bb54612a2e96b17b0",
     "automated_validation":  "passed",
-    "notes":  "El asistente ahora retoma el contexto de la conversacion: si preguntas por esa orden, consulta esa orden y no la lista generica de estados. Tambien explica como crear una orden de servicio desde cero y como dar de alta un equipo nuevo en el sistema."
+    "notes":  "Merge branch \u0027fix/preventivo-ia-menu\u0027"
 }
