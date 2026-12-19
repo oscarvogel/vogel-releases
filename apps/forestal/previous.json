@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "previous",
-    "version":  "2026.12.18.19.19.31",
-    "published_at":  "2026-12-18T19:34:14Z",
+    "version":  "2026.12.19.11.59.20",
+    "published_at":  "2026-12-19T12:12:49Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/previous/Forestal_Produccion_Setup.exe",
-    "sha256":  "1eba51b8ee1ba1c237f71599c08012638cd807a273bb735d3de1c46971d98cf8",
-    "source_commit":  "ddb045ab599b4d0bcca5da0bdb7b790fa541a9f0",
+    "sha256":  "3d54e119f1ebfd736e864e420c41dfe537394cdd55abe3916a01596448e05a17",
+    "source_commit":  "9d91c3c8b9ba5ae6f69c79c81ce795445a8004ff",
     "automated_validation":  "passed",
-    "notes":  "Ahora tambien avisa por WhatsApp cuando se graba una orden de servicio o cambia de estado (solo a usuarios con numero cargado, ademas del correo)."
+    "notes":  "El Asistente IA ahora explica por que un mantenimiento sigue vencido cruzando la orden, el plan y los ultimos trabajos, y como regularizarlo. Tambien responde preguntas largas contadas con tus propias palabras, sin reformularlas."
 }
