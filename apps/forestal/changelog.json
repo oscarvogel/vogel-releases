@@ -374,6 +374,14 @@
         "El Asistente IA ahora explica por que un mantenimiento sigue vencido cruzando la orden, el plan y los ultimos trabajos, y como regularizarlo.",
         "Tambien responde preguntas largas contadas con tus propias palabras, sin reformularlas."
       ]
+    },
+    {
+      "version": "2026.12.19.13.21.31",
+      "published_at": "2026-12-19T13:30:59Z",
+      "notes": [
+        "El Asistente IA ahora puede asentar un servicio ya realizado en una orden abierta, con vista previa y tu confirmacion antes de cerrarla.",
+        "Tambien entiende preguntas largas contadas con tus propias palabras, sin reformularlas, y sigue sin responder preguntas genericas fuera del sistema."
+      ]
     }
   ]
 }
