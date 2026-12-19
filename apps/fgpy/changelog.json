@@ -306,6 +306,13 @@
                                        "El asistente ahora retoma el contexto de la conversacion: si preguntas por esa orden, consulta esa orden y no la lista generica de estados.",
                                        "Tambien explica como crear una orden de servicio desde cero y como dar de alta un equipo nuevo en el sistema."
                                    ]
+                     },
+                     {
+                         "version":  "2026.12.19.14.33.55",
+                         "published_at":  "2026-12-19T14:44:46Z",
+                         "notes":  [
+                                       "Merge branch \u0027fix/preventivo-ia-menu\u0027"
+                                   ]
                      }
                  ]
 }
