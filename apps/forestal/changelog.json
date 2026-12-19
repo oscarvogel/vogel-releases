@@ -382,6 +382,14 @@
         "El Asistente IA ahora puede asentar un servicio ya realizado en una orden abierta, con vista previa y tu confirmacion antes de cerrarla.",
         "Tambien entiende preguntas largas contadas con tus propias palabras, sin reformularlas, y sigue sin responder preguntas genericas fuera del sistema."
       ]
+    },
+    {
+      "version": "2026.12.19.13.49.18",
+      "published_at": "2026-12-19T14:04:05Z",
+      "notes": [
+        "El asistente ahora retoma el contexto de la conversacion: si preguntas por esa orden, consulta esa orden y no la lista generica de estados.",
+        "Tambien explica como crear una orden de servicio desde cero y como dar de alta un equipo nuevo en el sistema."
+      ]
     }
   ]
 }
