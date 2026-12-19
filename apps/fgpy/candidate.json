@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "candidate",
-    "version":  "2026.12.19.13.54.06",
-    "published_at":  "2026-12-19T13:58:28Z",
+    "version":  "2026.12.19.14.33.55",
+    "published_at":  "2026-12-19T14:38:50Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-    "sha256":  "da66c10aea34fe0ac3904933f7007be8530a0c90bf3a65f1e9f6ef855faa71e3",
-    "source_commit":  "4744f69bd6b56afe6b865ca3997f44faea5c8443",
+    "sha256":  "b78f3ed7dee3ef3025edc63f1c42a802eccbee2b60afb741245269a189633bfb",
+    "source_commit":  "0419323fdbe69315ea746e0bb54612a2e96b17b0",
     "automated_validation":  "passed",
-    "notes":  "fix(asistente): seguimiento de orden en el prompt del planificador"
+    "notes":  "Merge branch \u0027fix/preventivo-ia-menu\u0027"
 }
