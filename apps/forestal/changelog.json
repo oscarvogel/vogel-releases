@@ -366,6 +366,14 @@
       "notes": [
         "Ahora tambien avisa por WhatsApp cuando se graba una orden de servicio o cambia de estado (solo a usuarios con numero cargado, ademas del correo)."
       ]
+    },
+    {
+      "version": "2026.12.19.11.59.20",
+      "published_at": "2026-12-19T12:12:49Z",
+      "notes": [
+        "El Asistente IA ahora explica por que un mantenimiento sigue vencido cruzando la orden, el plan y los ultimos trabajos, y como regularizarlo.",
+        "Tambien responde preguntas largas contadas con tus propias palabras, sin reformularlas."
+      ]
     }
   ]
 }
