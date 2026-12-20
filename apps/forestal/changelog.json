@@ -390,6 +390,17 @@
         "El asistente ahora retoma el contexto de la conversacion: si preguntas por esa orden, consulta esa orden y no la lista generica de estados.",
         "Tambien explica como crear una orden de servicio desde cero y como dar de alta un equipo nuevo en el sistema."
       ]
+    },
+    {
+      "version": "2026.12.20.10.39.33",
+      "published_at": "2026-12-20T10:47:18Z",
+      "notes": [
+        "El Asistente IA ahora deja elegir la máquina con un clic: ya no hace falta buscar su número, ID o patente.",
+        "Al nombrar una máquina muestra su lectura actual, lo que tiene vencido y sus órdenes abiertas, con botones para abrirlas.",
+        "Si un servicio sigue vencido, explica qué tareas faltan y en qué orden corresponde marcarlas.",
+        "Responde cuándo se hizo por última vez un trabajo y verifica la fecha y las horas de una orden.",
+        "Si hablás de cargar horas o kilómetros, aparece el botón para abrir Actualizar horas."
+      ]
     }
   ]
 }
