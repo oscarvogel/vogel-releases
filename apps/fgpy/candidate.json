@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "candidate",
-    "version":  "2026.12.21.18.54.12",
-    "published_at":  "2026-12-21T18:57:17Z",
+    "version":  "2026.12.21.19.04.33",
+    "published_at":  "2026-12-21T19:09:41Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-    "sha256":  "cb8da70c98d7c679442ae2e04bd715b28106e13f4669f04a3a587fa54d706f9b",
-    "source_commit":  "bde7b1b5fd17e125810d81a9e2fa64b01f716b89",
+    "sha256":  "46823c201451e3fd745d609b46509b3675fad0ed1a5ffa50c96bc307ea4b52ed",
+    "source_commit":  "4547e08f0d3813808fbc3bf2bb4e1df9037db7dc",
     "automated_validation":  "passed",
-    "notes":  "Merge branch \u0027codex/notificacion-pendientes-repuestos\u0027"
+    "notes":  "Merge branch \u0027fix/pendientes-repuestos-equipos-fgpy\u0027"
 }
