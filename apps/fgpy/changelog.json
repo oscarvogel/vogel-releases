@@ -321,6 +321,16 @@
                                        "Nuevo modulo de pendientes de repuestos: al cargar un pendiente se avisa automaticamente a administracion por correo y WhatsApp.",
                                        "Al cargar un pendiente de repuesto, los equipos se filtran por la unidad de negocio elegida y todos los combos permiten autocompletar."
                                    ]
+                     },
+                     {
+                         "version":  "2026.12.21.21.07.23",
+                         "published_at":  "2026-12-21T21:15:39Z",
+                         "notes":  [
+                                       "Solicitudes pendientes: nueva bandeja con pestanas Pendientes, Preparado y Consulta para ver las ordenes por estado.",
+                                       "Cada orden aparece una sola vez con todos sus repuestos y tareas, en lugar de repetirse por item.",
+                                       "Se pueden tildar varias ordenes y aprobarlas o rechazarlas juntas; el rechazo pide un motivo comun.",
+                                       "El filtro Desde/Hasta de la bandeja ahora filtra por fecha y se corrigio Aprobar o Modificar Estado desde el listado de ordenes."
+                                   ]
                      }
                  ]
 }
