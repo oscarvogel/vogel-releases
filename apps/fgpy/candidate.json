@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "candidate",
-    "version":  "2026.12.21.21.04.08",
-    "published_at":  "2026-12-21T21:07:12Z",
+    "version":  "2026.12.21.21.07.23",
+    "published_at":  "2026-12-21T21:10:30Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-    "sha256":  "f8349d3ae1a3daaccfb467aaf61613bc2df710d1dd647d90e59e37236962f614",
-    "source_commit":  "b60d804858e12158f694bc20f2200db414095189",
+    "sha256":  "ef112db1574587d41e3c75af2235528b75262f0836a9594d914c8d3d1e49c6df",
+    "source_commit":  "4f08cc7862bbc30408b5e08a92a60ad4908d5150",
     "automated_validation":  "passed",
-    "notes":  "Merge branch \u0027codex/bandeja-solicitudes-mantenimiento\u0027"
+    "notes":  "fix(mantenimiento): leer la orden desde N Orden en el listado de ordenes"
 }
