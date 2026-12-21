@@ -331,6 +331,14 @@
                                        "Se pueden tildar varias ordenes y aprobarlas o rechazarlas juntas; el rechazo pide un motivo comun.",
                                        "El filtro Desde/Hasta de la bandeja ahora filtra por fecha y se corrigio Aprobar o Modificar Estado desde el listado de ordenes."
                                    ]
+                     },
+                     {
+                         "version":  "2026.12.21.21.31.07",
+                         "published_at":  "2026-12-21T21:37:19Z",
+                         "notes":  [
+                                       "Solicitudes pendientes: nueva pestana Repuestos solicitados con los pendientes de repuestos en la misma pantalla.",
+                                       "Desde esa pestana se pueden filtrar, crear pendientes, abrir el detalle y registrar avances, cotizaciones y evidencias."
+                                   ]
                      }
                  ]
 }
