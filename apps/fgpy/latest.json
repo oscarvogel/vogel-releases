@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "latest",
-    "version":  "2026.12.21.20.22.42",
-    "published_at":  "2026-12-21T20:30:20Z",
+    "version":  "2026.12.21.21.07.23",
+    "published_at":  "2026-12-21T21:15:39Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/FGPY_Produccion_Setup.exe",
-    "sha256":  "f977dccd6cdf91503508b8421c0c064d9c67a7b5dbdb727d8b0d237360ffcd3a",
-    "source_commit":  "903f19745c95fb494b3a5e13b8adc887ef097757",
+    "sha256":  "ef112db1574587d41e3c75af2235528b75262f0836a9594d914c8d3d1e49c6df",
+    "source_commit":  "4f08cc7862bbc30408b5e08a92a60ad4908d5150",
     "automated_validation":  "passed",
-    "notes":  "Nuevo modulo de pendientes de repuestos: al cargar un pendiente se avisa automaticamente a administracion por correo y WhatsApp. Al cargar un pendiente de repuesto, los equipos se filtran por la unidad de negocio elegida y todos los combos permiten autocompletar."
+    "notes":  "Solicitudes pendientes: nueva bandeja con pestanas Pendientes, Preparado y Consulta para ver las ordenes por estado. Cada orden aparece una sola vez con todos sus repuestos y tareas, en lugar de repetirse por item. Se pueden tildar varias ordenes y aprobarlas o rechazarlas juntas; el rechazo pide un motivo comun. El filtro Desde/Hasta de la bandeja ahora filtra por fecha y se corrigio Aprobar o Modificar Estado desde el listado de ordenes."
 }
