@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "latest",
-    "version":  "2026.12.22.12.32.41",
-    "published_at":  "2026-12-22T12:44:31Z",
+    "version":  "2026.12.22.21.00.09",
+    "published_at":  "2026-12-22T21:30:05Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/Forestal_Produccion_Setup.exe",
-    "sha256":  "ea6d44b63470de5febee334221f83c3dc270bfbde88f28ef31a736e367533e83",
-    "source_commit":  "a3e393e3f375611978b7bc408b4cbdbd678b2864",
+    "sha256":  "4ce8597153752325e7862d389e8ba8a770ceffee3229a3e0a017eb77a6ff7c6b",
+    "source_commit":  "0d3ca20541f349d43071071d1bda39d84dafef4f",
     "automated_validation":  "passed",
-    "notes":  "Nuevo menú lateral: al elegir un módulo, sus pantallas aparecen en tarjetas a la derecha. Con Inicio se vuelve al tablero. El menú lateral ahora incluye todas las opciones de la barra superior que tengas habilitadas, ordenadas por secciones. Nuevo buscador de pantallas arriba del menú: escribí parte del nombre y presioná Enter. También se abre con Ctrl+K. Se corrigió Aprobar o Modificar Estado desde el listado de órdenes de servicio."
+    "notes":  "El menu lateral recupera el estilo oscuro aunque falte el archivo de temas en la carpeta de la instalacion. Si el tema visual no se carga, el sistema lo avisa y deja el detalle en el log."
 }
