@@ -411,6 +411,14 @@
                                        "Nuevo buscador de pantallas arriba del menú: escribí parte del nombre y presioná Enter. También se abre con Ctrl+K.",
                                        "Se corrigió Aprobar o Modificar Estado desde el listado de órdenes de servicio."
                                    ]
+                     },
+                     {
+                         "version":  "2026.12.22.21.00.09",
+                         "published_at":  "2026-12-22T21:30:05Z",
+                         "notes":  [
+                                       "El menu lateral recupera el estilo oscuro aunque falte el archivo de temas en la carpeta de la instalacion.",
+                                       "Si el tema visual no se carga, el sistema lo avisa y deja el detalle en el log."
+                                   ]
                      }
                  ]
 }
