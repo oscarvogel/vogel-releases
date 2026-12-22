@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "latest",
-    "version":  "2026.12.21.21.31.07",
-    "published_at":  "2026-12-21T21:37:19Z",
+    "version":  "2026.12.22.12.29.22",
+    "published_at":  "2026-12-22T12:42:07Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/FGPY_Produccion_Setup.exe",
-    "sha256":  "9813fad826ee8c40f9567395bc5e616c9b3531ea5072c4a8e30a5db460cc8716",
-    "source_commit":  "3f255b011382929c421e1f954a17089c7a4e099e",
+    "sha256":  "7d7cead2197561f09a086904371b3df1877a6d1104aa410b86901602987596a6",
+    "source_commit":  "a3e393e3f375611978b7bc408b4cbdbd678b2864",
     "automated_validation":  "passed",
-    "notes":  "Solicitudes pendientes: nueva pestana Repuestos solicitados con los pendientes de repuestos en la misma pantalla. Desde esa pestana se pueden filtrar, crear pendientes, abrir el detalle y registrar avances, cotizaciones y evidencias."
+    "notes":  "Nuevo menú lateral: al elegir un módulo, sus pantallas aparecen en tarjetas a la derecha. Con Inicio se vuelve al tablero. El menú lateral ahora incluye todas las opciones de la barra superior que tengas habilitadas, ordenadas por secciones. Nuevo buscador de pantallas arriba del menú: escribí parte del nombre y presioná Enter. También se abre con Ctrl+K."
 }
