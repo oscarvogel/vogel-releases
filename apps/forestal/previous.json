@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "previous",
-    "version":  "2026.12.20.10.39.33",
-    "published_at":  "2026-12-20T10:47:18Z",
+    "version":  "2026.12.22.12.32.41",
+    "published_at":  "2026-12-22T12:44:31Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/previous/Forestal_Produccion_Setup.exe",
-    "sha256":  "dbe7fe541f33e24f35f34bd5692e5aa646e84d754d34ed7290941ac6bb35860b",
-    "source_commit":  "16752f0f89c40090aa340d4bb1e22afc8f0a7d60",
+    "sha256":  "ea6d44b63470de5febee334221f83c3dc270bfbde88f28ef31a736e367533e83",
+    "source_commit":  "a3e393e3f375611978b7bc408b4cbdbd678b2864",
     "automated_validation":  "passed",
-    "notes":  "El Asistente IA ahora deja elegir la máquina con un clic: ya no hace falta buscar su número, ID o patente. Al nombrar una máquina muestra su lectura actual, lo que tiene vencido y sus órdenes abiertas, con botones para abrirlas. Si un servicio sigue vencido, explica qué tareas faltan y en qué orden corresponde marcarlas. Responde cuándo se hizo por última vez un trabajo y verifica la fecha y las horas de una orden. Si hablás de cargar horas o kilómetros, aparece el botón para abrir Actualizar horas."
+    "notes":  "Nuevo menú lateral: al elegir un módulo, sus pantallas aparecen en tarjetas a la derecha. Con Inicio se vuelve al tablero. El menú lateral ahora incluye todas las opciones de la barra superior que tengas habilitadas, ordenadas por secciones. Nuevo buscador de pantallas arriba del menú: escribí parte del nombre y presioná Enter. También se abre con Ctrl+K. Se corrigió Aprobar o Modificar Estado desde el listado de órdenes de servicio."
 }
