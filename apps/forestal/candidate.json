@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "candidate",
-    "version":  "2026.12.22.12.32.41",
-    "published_at":  "2026-12-22T12:35:46Z",
+    "version":  "2026.12.22.21.00.09",
+    "published_at":  "2026-12-22T21:07:56Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-    "sha256":  "ea6d44b63470de5febee334221f83c3dc270bfbde88f28ef31a736e367533e83",
-    "source_commit":  "a3e393e3f375611978b7bc408b4cbdbd678b2864",
+    "sha256":  "4ce8597153752325e7862d389e8ba8a770ceffee3229a3e0a017eb77a6ff7c6b",
+    "source_commit":  "0d3ca20541f349d43071071d1bda39d84dafef4f",
     "automated_validation":  "passed",
-    "notes":  "Merge branch \u0027claude/fgpy-sidebar-redesign-db9720\u0027"
+    "notes":  "fix(ui): diagnostico y validacion del tema oscuro del menu lateral (#442)"
 }
