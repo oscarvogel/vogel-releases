@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "candidate",
-    "version":  "2026.12.20.10.39.33",
-    "published_at":  "2026-12-20T10:44:08Z",
+    "version":  "2026.12.22.12.32.41",
+    "published_at":  "2026-12-22T12:35:46Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-    "sha256":  "dbe7fe541f33e24f35f34bd5692e5aa646e84d754d34ed7290941ac6bb35860b",
-    "source_commit":  "16752f0f89c40090aa340d4bb1e22afc8f0a7d60",
+    "sha256":  "ea6d44b63470de5febee334221f83c3dc270bfbde88f28ef31a736e367533e83",
+    "source_commit":  "a3e393e3f375611978b7bc408b4cbdbd678b2864",
     "automated_validation":  "passed",
-    "notes":  "Merge branch \u0027feat/asistente-diagnostico-conclusiones\u0027"
+    "notes":  "Merge branch \u0027claude/fgpy-sidebar-redesign-db9720\u0027"
 }
