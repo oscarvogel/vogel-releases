@@ -348,6 +348,14 @@
                                        "El menú lateral ahora incluye todas las opciones de la barra superior que tengas habilitadas, ordenadas por secciones.",
                                        "Nuevo buscador de pantallas arriba del menú: escribí parte del nombre y presioná Enter. También se abre con Ctrl+K."
                                    ]
+                     },
+                     {
+                         "version":  "2026.12.22.20.51.29",
+                         "published_at":  "2026-12-22T21:25:43Z",
+                         "notes":  [
+                                       "El menu lateral recupera el estilo oscuro aunque falte el archivo de temas en la carpeta de la instalacion.",
+                                       "Si el tema visual no se carga, el sistema lo avisa y deja el detalle en el log."
+                                   ]
                      }
                  ]
 }
