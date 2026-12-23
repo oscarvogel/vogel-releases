@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "candidate",
-    "version":  "2026.12.22.21.00.09",
-    "published_at":  "2026-12-22T21:07:56Z",
+    "version":  "2026.12.23.18.03.57",
+    "published_at":  "2026-12-23T18:07:55Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-    "sha256":  "4ce8597153752325e7862d389e8ba8a770ceffee3229a3e0a017eb77a6ff7c6b",
-    "source_commit":  "0d3ca20541f349d43071071d1bda39d84dafef4f",
+    "sha256":  "56a606fcf35780299276f24117749eac03885c26ad65aad5c6386ef3c25c225c",
+    "source_commit":  "ea5cfb3d9c0a3df625e906c0e05b33ce9df1412b",
     "automated_validation":  "passed",
-    "notes":  "fix(ui): diagnostico y validacion del tema oscuro del menu lateral (#442)"
+    "notes":  "feat(viandas): administrar viandas desde FGPY (#449)"
 }
