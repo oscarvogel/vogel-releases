@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "previous",
-    "version":  "2026.12.22.12.29.22",
-    "published_at":  "2026-12-22T12:42:07Z",
+    "version":  "2026.12.22.20.51.29",
+    "published_at":  "2026-12-22T21:25:43Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/previous/FGPY_Produccion_Setup.exe",
-    "sha256":  "7d7cead2197561f09a086904371b3df1877a6d1104aa410b86901602987596a6",
-    "source_commit":  "a3e393e3f375611978b7bc408b4cbdbd678b2864",
+    "sha256":  "a10db54531b39705923c36dc516bb9bd3c997c0099580596a89d7725a1cd0d41",
+    "source_commit":  "0d3ca20541f349d43071071d1bda39d84dafef4f",
     "automated_validation":  "passed",
-    "notes":  "Nuevo menú lateral: al elegir un módulo, sus pantallas aparecen en tarjetas a la derecha. Con Inicio se vuelve al tablero. El menú lateral ahora incluye todas las opciones de la barra superior que tengas habilitadas, ordenadas por secciones. Nuevo buscador de pantallas arriba del menú: escribí parte del nombre y presioná Enter. También se abre con Ctrl+K."
+    "notes":  "El menu lateral recupera el estilo oscuro aunque falte el archivo de temas en la carpeta de la instalacion. Si el tema visual no se carga, el sistema lo avisa y deja el detalle en el log."
 }
