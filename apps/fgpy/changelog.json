@@ -356,6 +356,15 @@
                                        "El menu lateral recupera el estilo oscuro aunque falte el archivo de temas en la carpeta de la instalacion.",
                                        "Si el tema visual no se carga, el sistema lo avisa y deja el detalle en el log."
                                    ]
+                     },
+                     {
+                         "version":  "2026.12.23.17.30.53",
+                         "published_at":  "2026-12-23T17:56:06Z",
+                         "notes":  [
+                                       "Nueva pantalla Viandas para administradores y usuarios habilitados: control diario, frentes y horarios, comensales y cartel con el código QR para imprimir.",
+                                       "En Empleados, nuevo botón PIN de Viandas para asignarle un PIN nuevo a un comensal.",
+                                       "Ya no aparece por error el aviso de tema visual al abrir el sistema."
+                                   ]
                      }
                  ]
 }
