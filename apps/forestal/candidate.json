@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "candidate",
-    "version":  "2026.12.23.18.03.57",
-    "published_at":  "2026-12-23T18:07:55Z",
+    "version":  "2026.12.24.18.13.09",
+    "published_at":  "2026-12-24T18:18:13Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-    "sha256":  "56a606fcf35780299276f24117749eac03885c26ad65aad5c6386ef3c25c225c",
-    "source_commit":  "ea5cfb3d9c0a3df625e906c0e05b33ce9df1412b",
+    "sha256":  "cd5fe2a5a0c92c9421651f80d597499ebbb329eba88a018073a2fd01b382fa61",
+    "source_commit":  "0967be25cb88aed3eb75cdbf27145cfaff55ffc6",
     "automated_validation":  "passed",
-    "notes":  "feat(viandas): administrar viandas desde FGPY (#449)"
+    "notes":  "feat(mantenimiento): historial de estados OS listable en pantalla, informe y asistente (#434)"
 }
