@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "latest",
-    "version":  "2026.12.24.18.13.09",
-    "published_at":  "2026-12-24T18:24:32Z",
+    "version":  "2026.12.26.12.12.02",
+    "published_at":  "2026-12-26T12:27:54Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/Forestal_Produccion_Setup.exe",
-    "sha256":  "cd5fe2a5a0c92c9421651f80d597499ebbb329eba88a018073a2fd01b382fa61",
-    "source_commit":  "0967be25cb88aed3eb75cdbf27145cfaff55ffc6",
+    "sha256":  "81365506c6e087eafb306a3da21f3013911f5c6fe183369e1b758c5d6455d836",
+    "source_commit":  "a3c0765a2a277d081a73383192a8ed5c2ae0521f",
     "automated_validation":  "passed",
-    "notes":  "Historial de las ordenes de servicio: desde Mas acciones \u003e Ver historial se ve cada cambio de estado con fecha, hora, usuario y estado anterior y nuevo. El Informe de Ordenes de Servicio agrega las columnas Solicitado por y Autorizado por en pantalla, PDF y Excel. El Asistente IA filtra ordenes por solicitante o autorizante, muestra el historial completo al detallar una orden y mejora la busqueda de ayuda con errores de tipeo. Actualizar horas avisa antes de guardar si la lectura parece de otra unidad o si avanza mas de lo posible. Al cargar un plan a un equipo, la unidad de cada tarea nueva sale del equipo y no del tipo de tarea. Importacion de Tango: los gastos por unidad de negocio suman sueldos y detalle contable por comprobante, con facturas diarias y deuda vencida."
+    "notes":  "La búsqueda de tareas y repuestos por rango de fechas ahora encuentra también repuestos en modo Ambos y avisa cuando no hay coincidencias."
 }
