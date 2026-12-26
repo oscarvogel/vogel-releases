@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "candidate",
-    "version":  "2026.12.24.18.07.43",
-    "published_at":  "2026-12-24T18:13:05Z",
+    "version":  "2026.12.26.12.06.59",
+    "published_at":  "2026-12-26T12:11:58Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-    "sha256":  "0ea24d728f076fc70d2d24e4d56c4f5ed9a43e55d77bb9b6d9e291cc4d06dc3b",
-    "source_commit":  "0967be25cb88aed3eb75cdbf27145cfaff55ffc6",
+    "sha256":  "ccc0fa044af224f91930e6edb1542ed82cba692337b0d8a0b15b8135d3be560f",
+    "source_commit":  "a3c0765a2a277d081a73383192a8ed5c2ae0521f",
     "automated_validation":  "passed",
-    "notes":  "feat(mantenimiento): historial de estados OS listable en pantalla, informe y asistente (#434)"
+    "notes":  "fix(mantenimiento): buscar repuestos en modo Ambos del informe de garantía (#27) (#452)"
 }
