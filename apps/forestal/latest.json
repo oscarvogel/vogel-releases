@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "latest",
-    "version":  "2026.12.26.12.12.02",
-    "published_at":  "2026-12-26T12:27:54Z",
+    "version":  "2026.12.26.13.08.37",
+    "published_at":  "2026-12-26T13:24:38Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/Forestal_Produccion_Setup.exe",
-    "sha256":  "81365506c6e087eafb306a3da21f3013911f5c6fe183369e1b758c5d6455d836",
-    "source_commit":  "a3c0765a2a277d081a73383192a8ed5c2ae0521f",
+    "sha256":  "f1cc2c8dcbc80bf80ed2ed760032c7c183e3b4f1932930acdc61037b8e29fe02",
+    "source_commit":  "1a4a061f9b793c369975e08e9d5aa8d203afd6f0",
     "automated_validation":  "passed",
-    "notes":  "La búsqueda de tareas y repuestos por rango de fechas ahora encuentra también repuestos en modo Ambos y avisa cuando no hay coincidencias."
+    "notes":  "En la búsqueda de tareas y repuestos por rango de fechas ahora se puede elegir una tarea y un repuesto a la vez, y se muestran solo las órdenes que cumplen los dos."
 }
