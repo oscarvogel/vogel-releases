@@ -376,6 +376,13 @@
                                        "Actualizar horas avisa antes de guardar si la lectura parece de otra unidad o si avanza mas de lo posible.",
                                        "Al cargar un plan a un equipo, la unidad de cada tarea nueva sale del equipo y no del tipo de tarea."
                                    ]
+                     },
+                     {
+                         "version":  "2026.12.26.12.06.59",
+                         "published_at":  "2026-12-26T12:25:36Z",
+                         "notes":  [
+                                       "La búsqueda de tareas y repuestos por rango de fechas ahora encuentra también repuestos en modo Ambos y avisa cuando no hay coincidencias."
+                                   ]
                      }
                  ]
 }
