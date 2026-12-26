@@ -438,6 +438,13 @@
                          "notes":  [
                                        "La búsqueda de tareas y repuestos por rango de fechas ahora encuentra también repuestos en modo Ambos y avisa cuando no hay coincidencias."
                                    ]
+                     },
+                     {
+                         "version":  "2026.12.26.13.08.37",
+                         "published_at":  "2026-12-26T13:24:38Z",
+                         "notes":  [
+                                       "En la búsqueda de tareas y repuestos por rango de fechas ahora se puede elegir una tarea y un repuesto a la vez, y se muestran solo las órdenes que cumplen los dos."
+                                   ]
                      }
                  ]
 }
