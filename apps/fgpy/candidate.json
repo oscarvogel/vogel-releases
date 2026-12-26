@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "candidate",
-    "version":  "2026.12.26.12.06.59",
-    "published_at":  "2026-12-26T12:11:58Z",
+    "version":  "2026.12.26.13.04.01",
+    "published_at":  "2026-12-26T13:08:32Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-    "sha256":  "ccc0fa044af224f91930e6edb1542ed82cba692337b0d8a0b15b8135d3be560f",
-    "source_commit":  "a3c0765a2a277d081a73383192a8ed5c2ae0521f",
+    "sha256":  "09e426a9b37e95801167112269a08995952c0ee4b6820af5419f9adb6c36f1c7",
+    "source_commit":  "1a4a061f9b793c369975e08e9d5aa8d203afd6f0",
     "automated_validation":  "passed",
-    "notes":  "fix(mantenimiento): buscar repuestos en modo Ambos del informe de garantía (#27) (#452)"
+    "notes":  "fix(mantenimiento): filtrar por tarea y repuesto a la vez en el informe de garantía (#453) (#454)"
 }
