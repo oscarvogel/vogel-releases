@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "candidate",
-    "version":  "2026.12.24.18.13.09",
-    "published_at":  "2026-12-24T18:18:13Z",
+    "version":  "2026.12.26.12.12.02",
+    "published_at":  "2026-12-26T12:15:26Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-    "sha256":  "cd5fe2a5a0c92c9421651f80d597499ebbb329eba88a018073a2fd01b382fa61",
-    "source_commit":  "0967be25cb88aed3eb75cdbf27145cfaff55ffc6",
+    "sha256":  "81365506c6e087eafb306a3da21f3013911f5c6fe183369e1b758c5d6455d836",
+    "source_commit":  "a3c0765a2a277d081a73383192a8ed5c2ae0521f",
     "automated_validation":  "passed",
-    "notes":  "feat(mantenimiento): historial de estados OS listable en pantalla, informe y asistente (#434)"
+    "notes":  "fix(mantenimiento): buscar repuestos en modo Ambos del informe de garantía (#27) (#452)"
 }
