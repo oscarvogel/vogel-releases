@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "candidate",
-    "version":  "2026.12.26.13.08.37",
-    "published_at":  "2026-12-26T13:13:27Z",
+    "version":  "2026.12.27.12.39.11",
+    "published_at":  "2026-12-27T12:42:30Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-    "sha256":  "f1cc2c8dcbc80bf80ed2ed760032c7c183e3b4f1932930acdc61037b8e29fe02",
-    "source_commit":  "1a4a061f9b793c369975e08e9d5aa8d203afd6f0",
+    "sha256":  "188a659aba316b34f4db6d8c28f19f667b43c97343f4cbc2871f8a5dc3a09eb5",
+    "source_commit":  "ba9f060ee1146e038a36afa02ddac780343422e9",
     "automated_validation":  "passed",
-    "notes":  "fix(mantenimiento): filtrar por tarea y repuesto a la vez en el informe de garantía (#453) (#454)"
+    "notes":  "feat(asistente): historial de trabajos por repuesto o tarea (#412) (#455)"
 }
