@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "previous",
-    "version":  "2026.12.26.13.04.01",
-    "published_at":  "2026-12-26T13:20:40Z",
+    "version":  "2026.12.27.14.03.19",
+    "published_at":  "2026-12-27T14:12:52Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/previous/FGPY_Produccion_Setup.exe",
-    "sha256":  "09e426a9b37e95801167112269a08995952c0ee4b6820af5419f9adb6c36f1c7",
-    "source_commit":  "1a4a061f9b793c369975e08e9d5aa8d203afd6f0",
+    "sha256":  "11e8511d688a5cc371fb8b150c909784e0397fe1d2dd0ce9e11474f34161147e",
+    "source_commit":  "a4746ec1d25ac6ebad340e5d4a64604e96667450",
     "automated_validation":  "passed",
-    "notes":  "En la búsqueda de tareas y repuestos por rango de fechas ahora se puede elegir una tarea y un repuesto a la vez, y se muestran solo las órdenes que cumplen los dos."
+    "notes":  "El Asistente IA ahora responde qué trabajos se hicieron con un repuesto o una tarea, en un equipo o en toda la flota. Por ejemplo: \"¿a qué equipos se les cambió la batería?\". Se puede indicar un período, como \"últimos 3 meses\" o \"en noviembre\". Muestra los trabajos de órdenes cerradas. También encuentra repuestos cargados con abreviaturas, como HIDRAU por hidráulico o TERM por terminal."
 }
