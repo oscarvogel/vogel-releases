@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "candidate",
-    "version":  "2026.12.27.14.03.19",
-    "published_at":  "2026-12-27T14:06:23Z",
+    "version":  "2026.12.28.11.01.50",
+    "published_at":  "2026-12-28T11:07:00Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-    "sha256":  "11e8511d688a5cc371fb8b150c909784e0397fe1d2dd0ce9e11474f34161147e",
-    "source_commit":  "a4746ec1d25ac6ebad340e5d4a64604e96667450",
+    "sha256":  "8a09e32b9b574c93c96656928e87f4f243906bb01c88d36fa60324d6a0db6eba",
+    "source_commit":  "e7f7ca74c895ffa7be82f5c9167ab467b466f5d9",
     "automated_validation":  "passed",
-    "notes":  "fix(asistente): reconocer abreviaturas del catálogo en el historial (#412) (#456)"
+    "notes":  "fix(empleados): ampliar la ventana y no inventar fechas faltantes en la ficha (#458)"
 }
