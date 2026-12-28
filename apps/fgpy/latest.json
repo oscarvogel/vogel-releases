@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "latest",
-    "version":  "2026.12.27.14.03.19",
-    "published_at":  "2026-12-27T14:12:52Z",
+    "version":  "2026.12.28.12.07.13",
+    "published_at":  "2026-12-28T12:22:45Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/FGPY_Produccion_Setup.exe",
-    "sha256":  "11e8511d688a5cc371fb8b150c909784e0397fe1d2dd0ce9e11474f34161147e",
-    "source_commit":  "a4746ec1d25ac6ebad340e5d4a64604e96667450",
+    "sha256":  "eeb547e5d73fed7c3968c87a0c98e87874653f8f35059e666a1552ac66d146b5",
+    "source_commit":  "9e6eb8a48eba48ec6b0a5bcd9399b4b386a89b3b",
     "automated_validation":  "passed",
-    "notes":  "El Asistente IA ahora responde qué trabajos se hicieron con un repuesto o una tarea, en un equipo o en toda la flota. Por ejemplo: \"¿a qué equipos se les cambió la batería?\". Se puede indicar un período, como \"últimos 3 meses\" o \"en noviembre\". Muestra los trabajos de órdenes cerradas. También encuentra repuestos cargados con abreviaturas, como HIDRAU por hidráulico o TERM por terminal."
+    "notes":  "Empleados: la ventana abre más amplia y las fechas que faltan se ven vacías, sin completarse con fechas inventadas. Asistente IA: con permiso de Viandas, se le puede pedir «cambiame el PIN a Nombre Apellido» y abre la ventana para cargarlo."
 }
