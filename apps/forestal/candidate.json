@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "candidate",
-    "version":  "2026.12.27.13.12.36",
-    "published_at":  "2026-12-27T13:15:30Z",
+    "version":  "2026.12.28.11.07.04",
+    "published_at":  "2026-12-28T11:11:06Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-    "sha256":  "92a92f282e77e687549266e2409e62800ee77d3e524de3890e59d3fc6128b259",
-    "source_commit":  "a4746ec1d25ac6ebad340e5d4a64604e96667450",
+    "sha256":  "4ee71cc8ef0cc48c41acda583b7e910450e6503d2087eb1a6c7769e3d7fc3f7a",
+    "source_commit":  "e7f7ca74c895ffa7be82f5c9167ab467b466f5d9",
     "automated_validation":  "passed",
-    "notes":  "fix(asistente): reconocer abreviaturas del catálogo en el historial (#412) (#456)"
+    "notes":  "fix(empleados): ampliar la ventana y no inventar fechas faltantes en la ficha (#458)"
 }
