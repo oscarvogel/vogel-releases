@@ -399,6 +399,14 @@
                                        "Se puede indicar un período, como \"últimos 3 meses\" o \"en noviembre\". Muestra los trabajos de órdenes cerradas.",
                                        "También encuentra repuestos cargados con abreviaturas, como HIDRAU por hidráulico o TERM por terminal."
                                    ]
+                     },
+                     {
+                         "version":  "2026.12.28.12.07.13",
+                         "published_at":  "2026-12-28T12:22:45Z",
+                         "notes":  [
+                                       "Empleados: la ventana abre más amplia y las fechas que faltan se ven vacías, sin completarse con fechas inventadas.",
+                                       "Asistente IA: con permiso de Viandas, se le puede pedir «cambiame el PIN a Nombre Apellido» y abre la ventana para cargarlo."
+                                   ]
                      }
                  ]
 }
