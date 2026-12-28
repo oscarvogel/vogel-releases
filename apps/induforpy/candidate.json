@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "induforpy",
   "channel": "candidate",
-  "version": "20261218.163024",
-  "published_at": "2026-12-18T19:35:49Z",
+  "version": "20261228.161909",
+  "published_at": "2026-12-28T19:22:49Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/induforpy-candidate/InduForPy_Setup.exe",
-  "sha256": "14cbdf76fbb2f17c44dc53f50734f114359249008824b1afd829a6206e6ec18e",
-  "notes": "Primera versión con actualizador automático y publicación en vogel-releases.",
-  "source_commit": "05d93a93fb4289cd1b53e4f2106645568ae0da9a",
-  "signature": "g4R6k7ngRu8TtqVNKs7jwuqDABVarKWWd5O7OrUFNMV8DBCMkBCxggjTOKbSm/OnOEyjtm0dS7E8RvqaBG5vDA=="
+  "sha256": "cb872cc659c7a1b7c2b043e4b1387473b9491d99ca4cd7529f9ff1dbff51073d",
+  "notes": "Saldo histórico de proveedores con reconstrucción inversa predeterminada, cierre por fecha de comprobante, control de anticipos y pagos repetidos, Excel provisorio y avisos extensos con desplazamiento.",
+  "source_commit": "5895ee332fc431048cc487eda13777ca342d33d6",
+  "signature": "MsURRK2Iu2sfKMeAR8BUfFwhkmpONG9QxNj1uxJjELln73X4ZSr9tHTWHStShzcSnjkP0laM8RaPGIgkUsPBBA=="
 }
