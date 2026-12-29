@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "fgpy",
     "channel":  "candidate",
-    "version":  "2026.12.28.12.07.13",
-    "published_at":  "2026-12-28T12:10:44Z",
+    "version":  "2026.12.29.19.58.43",
+    "published_at":  "2026-12-29T20:02:47Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-    "sha256":  "eeb547e5d73fed7c3968c87a0c98e87874653f8f35059e666a1552ac66d146b5",
-    "source_commit":  "9e6eb8a48eba48ec6b0a5bcd9399b4b386a89b3b",
+    "sha256":  "403804a2b9bd018fcee3e0f55874309128009beec65ba74deda14be3fbaa3aa9",
+    "source_commit":  "ea6e68cc3de4463def7e97dfdd6b2812681fa697",
     "automated_validation":  "passed",
-    "notes":  "feat(asistente): abrir la ventana de PIN de Viandas desde el chat (#460)"
+    "notes":  "feat(neumaticos): envío con remito/refacción, corrección de fecha y recepción con costo (#472)"
 }
