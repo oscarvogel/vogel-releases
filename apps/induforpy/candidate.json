@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "induforpy",
   "channel": "candidate",
-  "version": "20261228.161909",
-  "published_at": "2026-12-28T19:22:49Z",
+  "version": "20261229.160330",
+  "published_at": "2026-12-29T19:07:48Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/induforpy-candidate/InduForPy_Setup.exe",
-  "sha256": "cb872cc659c7a1b7c2b043e4b1387473b9491d99ca4cd7529f9ff1dbff51073d",
-  "notes": "Saldo histórico de proveedores con reconstrucción inversa predeterminada, cierre por fecha de comprobante, control de anticipos y pagos repetidos, Excel provisorio y avisos extensos con desplazamiento.",
-  "source_commit": "5895ee332fc431048cc487eda13777ca342d33d6",
-  "signature": "MsURRK2Iu2sfKMeAR8BUfFwhkmpONG9QxNj1uxJjELln73X4ZSr9tHTWHStShzcSnjkP0laM8RaPGIgkUsPBBA=="
+  "sha256": "5b49dfecc39b256ada0c2ce23b1773c8f154ebfaa7ce4e68691853e2b8a95c72",
+  "notes": "Compatible con el servidor MySQL 6.0.3: conexión, ingreso, auditoría y copia de seguridad. Saldo histórico de proveedores más rápido en ese servidor. La copia de seguridad ahora verifica que haya quedado completa.",
+  "source_commit": "245b63dd2862a968c4eaf016a936a22413d0f86c",
+  "signature": "tqz6rHBZ2vuGA/JVtCHYxkpMTeqWeJV6dmoK0Gzmi5Fw05l4jbAbpwQVvLojNIchO1ZGyCB6SxutbGe71q+6DA=="
 }
