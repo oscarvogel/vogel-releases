@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "candidate",
-    "version":  "2026.12.28.14.46.26",
-    "published_at":  "2026-12-28T14:54:32Z",
+    "version":  "2026.12.29.20.03.49",
+    "published_at":  "2026-12-29T20:08:45Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-    "sha256":  "8a0834bb9bace91a97c8ce14b5513ced815e01e9bfdcd5e41352bbf273d620c6",
-    "source_commit":  "9e6eb8a48eba48ec6b0a5bcd9399b4b386a89b3b",
+    "sha256":  "215aedf451ddce4bdbd7539777e0079c0bced3412ce5c7b4012844484f81b765",
+    "source_commit":  "ea6e68cc3de4463def7e97dfdd6b2812681fa697",
     "automated_validation":  "passed",
-    "notes":  "feat(asistente): abrir la ventana de PIN de Viandas desde el chat (#460)"
+    "notes":  "feat(neumaticos): envío con remito/refacción, corrección de fecha y recepción con costo (#472)"
 }
