@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "latest",
-    "version":  "2026.12.28.12.10.48",
-    "published_at":  "2026-12-28T12:26:58Z",
+    "version":  "2026.12.30.13.33.30",
+    "published_at":  "2026-12-30T14:11:00Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/latest/Forestal_Produccion_Setup.exe",
-    "sha256":  "d8cda686d02c65fc4fbb765c5dcee5195b66aef662e6c7216c145f349b26abd1",
-    "source_commit":  "9e6eb8a48eba48ec6b0a5bcd9399b4b386a89b3b",
+    "sha256":  "0ad7a78d1e7ddde60b5365f8b59268edfa0ad31ffbff8b3b39c178a1d5c0d15e",
+    "source_commit":  "b3cf4129f72384cf131204f761e9f5305c7c4732",
     "automated_validation":  "passed",
-    "notes":  "Empleados: la ventana abre más amplia, la ficha muestra todos sus campos y las fechas que faltan se ven vacías, sin completarse con fechas inventadas."
+    "notes":  "Envío de neumáticos a proveedor: ahora pide el número de remito y el tipo de refacción de cada rueda, y se pueden enviar también las ruedas que están en estado BODEGA. Recepción de neumáticos: el costo del recapado es obligatorio, salvo que la rueda vuelva sin cargo o por garantía, indicando el motivo. Asistente IA: permite corregir la fecha de un envío a proveedor ya registrado y vuelve a responder la consulta de órdenes de servicio cargadas."
 }
