@@ -2,12 +2,12 @@
     "schema_version":  1,
     "app_id":  "forestal",
     "channel":  "candidate",
-    "version":  "2026.12.29.20.03.49",
-    "published_at":  "2026-12-29T20:08:45Z",
+    "version":  "2026.12.30.13.33.30",
+    "published_at":  "2026-12-30T13:41:38Z",
     "mandatory":  false,
     "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-    "sha256":  "215aedf451ddce4bdbd7539777e0079c0bced3412ce5c7b4012844484f81b765",
-    "source_commit":  "ea6e68cc3de4463def7e97dfdd6b2812681fa697",
+    "sha256":  "0ad7a78d1e7ddde60b5365f8b59268edfa0ad31ffbff8b3b39c178a1d5c0d15e",
+    "source_commit":  "b3cf4129f72384cf131204f761e9f5305c7c4732",
     "automated_validation":  "passed",
-    "notes":  "feat(neumaticos): envío con remito/refacción, corrección de fecha y recepción con costo (#472)"
+    "notes":  "fix(neumaticos): permitir el envío a proveedor desde BODEGA indicando la refacción (#476)"
 }
