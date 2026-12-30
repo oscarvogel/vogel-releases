@@ -461,6 +461,15 @@
                          "notes":  [
                                        "Empleados: la ventana abre más amplia, la ficha muestra todos sus campos y las fechas que faltan se ven vacías, sin completarse con fechas inventadas."
                                    ]
+                     },
+                     {
+                         "version":  "2026.12.30.13.33.30",
+                         "published_at":  "2026-12-30T14:11:00Z",
+                         "notes":  [
+                                       "Envío de neumáticos a proveedor: ahora pide el número de remito y el tipo de refacción de cada rueda, y se pueden enviar también las ruedas que están en estado BODEGA.",
+                                       "Recepción de neumáticos: el costo del recapado es obligatorio, salvo que la rueda vuelva sin cargo o por garantía, indicando el motivo.",
+                                       "Asistente IA: permite corregir la fecha de un envío a proveedor ya registrado y vuelve a responder la consulta de órdenes de servicio cargadas."
+                                   ]
                      }
                  ]
 }
