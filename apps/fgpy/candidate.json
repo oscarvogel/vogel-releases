@@ -1,13 +1,13 @@
 {
-    "schema_version":  1,
-    "app_id":  "fgpy",
-    "channel":  "candidate",
-    "version":  "2026.12.29.19.58.43",
-    "published_at":  "2026-12-29T20:02:47Z",
-    "mandatory":  false,
-    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-    "sha256":  "403804a2b9bd018fcee3e0f55874309128009beec65ba74deda14be3fbaa3aa9",
-    "source_commit":  "ea6e68cc3de4463def7e97dfdd6b2812681fa697",
-    "automated_validation":  "passed",
-    "notes":  "feat(neumaticos): envío con remito/refacción, corrección de fecha y recepción con costo (#472)"
+  "schema_version": 1,
+  "app_id": "fgpy",
+  "channel": "candidate",
+  "version": "2026.12.31.10.08.39",
+  "published_at": "2026-12-31T10:15:27Z",
+  "mandatory": false,
+  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
+  "sha256": "32d465403856de3e3099951ba721a69ed9769f8c548a408e13cebf6fe4b51687",
+  "source_commit": "e18c63e5fd06cf74b872cc153ef1bb54ee97901e",
+  "automated_validation": "passed",
+  "notes": "Merge pull request #477 from oscarvogel/codex/informes-viandas"
 }
