@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "candidate",
-  "version": "2026.12.31.10.08.39",
-  "published_at": "2026-12-31T10:15:27Z",
+  "version": "2026.12.31.10.40.08",
+  "published_at": "2026-12-31T10:46:18Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-  "sha256": "32d465403856de3e3099951ba721a69ed9769f8c548a408e13cebf6fe4b51687",
-  "source_commit": "e18c63e5fd06cf74b872cc153ef1bb54ee97901e",
+  "sha256": "becd0e1cba6a4dccb214d4fca7423c0429e6a2546a26692e11ca7859231c9d45",
+  "source_commit": "bf479e4703c2e96c7d0cd7c2c9e88ed449eb0125",
   "automated_validation": "passed",
-  "notes": "Merge pull request #477 from oscarvogel/codex/informes-viandas"
+  "notes": "Merge pull request #478 from oscarvogel/codex/viandas-informes-solo-lectura"
 }
