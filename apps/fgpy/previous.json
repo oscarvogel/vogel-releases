@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "previous",
-  "version": "2026.12.31.10.08.39",
-  "published_at": "2026-12-31T10:23:06Z",
+  "version": "2026.12.31.10.44.11",
+  "published_at": "2026-12-31T10:52:05Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/previous/FGPY_Produccion_Setup.exe",
-  "sha256": "32d465403856de3e3099951ba721a69ed9769f8c548a408e13cebf6fe4b51687",
-  "source_commit": "e18c63e5fd06cf74b872cc153ef1bb54ee97901e",
+  "sha256": "f19033f26770145c23ff6c545a53d6ef70d56d976f6010f888006e2b5ea8b903",
+  "source_commit": "9885064dadbf2d9c47b80a666916489bfbd0a171",
   "automated_validation": "passed",
-  "notes": "Viandas: abrí los informes desde el menú lateral, filtrá por período, frente y comida y exportá el tablero y los seis informes a Excel o PDF. Los costos por proveedor son estimados. Neumáticos: registrá envíos a refacción con remito, corregí fechas y cargá el costo de recepción. También podés enviar desde bodega. Asistente IA: se corrigió la consulta de órdenes de servicio cargadas."
+  "notes": "Viandas: Informes se abre en una ventana independiente de solo lectura. El nuevo permiso permite consultar y exportar sin administrar datos ni cambiar PIN. Al exportar a Excel, FGPY abre el archivo guardado con la aplicación asociada. Si no puede abrirlo, muestra la ubicación."
 }
