@@ -416,6 +416,14 @@
         "Neumáticos: registrá envíos a refacción con remito, corregí fechas y cargá el costo de recepción. También podés enviar desde bodega.",
         "Asistente IA: se corrigió la consulta de órdenes de servicio cargadas."
       ]
+    },
+    {
+      "version": "2026.12.31.10.44.11",
+      "published_at": "2026-12-31T10:52:05Z",
+      "notes": [
+        "Viandas: Informes se abre en una ventana independiente de solo lectura. El nuevo permiso permite consultar y exportar sin administrar datos ni cambiar PIN.",
+        "Al exportar a Excel, FGPY abre el archivo guardado con la aplicación asociada. Si no puede abrirlo, muestra la ubicación."
+      ]
     }
   ]
 }
