@@ -424,6 +424,14 @@
         "Viandas: Informes se abre en una ventana independiente de solo lectura. El nuevo permiso permite consultar y exportar sin administrar datos ni cambiar PIN.",
         "Al exportar a Excel, FGPY abre el archivo guardado con la aplicación asociada. Si no puede abrirlo, muestra la ubicación."
       ]
+    },
+    {
+      "version": "2026.12.31.18.20.43",
+      "published_at": "2026-12-31T18:29:38Z",
+      "notes": [
+        "Viandas agrega informes de visitas y retiros tardíos y resúmenes por unidad y origen.",
+        "Los administradores pueden asignar y revisar tareas de viandas. Los encargados responden desde Mis tareas en el celular."
+      ]
     }
   ]
 }
