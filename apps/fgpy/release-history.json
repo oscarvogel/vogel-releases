@@ -433,6 +433,14 @@
       "timestamp": "2026-12-31T18:29:38Z",
       "actor": "Usuario",
       "source": "local"
+    },
+    {
+      "action": "promote_candidate",
+      "version": "2027.01.01.14.17.21",
+      "sha256": "219546ffc097673bb80e617af045ab93e66e054590c1c67cfac19b57ce8cfd1a",
+      "timestamp": "2027-01-01T14:42:59Z",
+      "actor": "Usuario",
+      "source": "local"
     }
   ]
 }
