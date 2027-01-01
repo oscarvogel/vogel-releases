@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "previous",
-  "version": "2026.12.31.10.44.11",
-  "published_at": "2026-12-31T10:52:05Z",
+  "version": "2026.12.31.18.20.43",
+  "published_at": "2026-12-31T18:29:38Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/previous/FGPY_Produccion_Setup.exe",
-  "sha256": "f19033f26770145c23ff6c545a53d6ef70d56d976f6010f888006e2b5ea8b903",
-  "source_commit": "9885064dadbf2d9c47b80a666916489bfbd0a171",
+  "sha256": "5fe4c715a494801ab92d429ecd0a8c3fbc9d3227469a2201df53b540e66cbca3",
+  "source_commit": "a198f921e9e365c6be9319b5b1042a538cdaccf0",
   "automated_validation": "passed",
-  "notes": "Viandas: Informes se abre en una ventana independiente de solo lectura. El nuevo permiso permite consultar y exportar sin administrar datos ni cambiar PIN. Al exportar a Excel, FGPY abre el archivo guardado con la aplicación asociada. Si no puede abrirlo, muestra la ubicación."
+  "notes": "Viandas agrega informes de visitas y retiros tardíos y resúmenes por unidad y origen. Los administradores pueden asignar y revisar tareas de viandas. Los encargados responden desde Mis tareas en el celular."
 }
