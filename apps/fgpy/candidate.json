@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "candidate",
-  "version": "2027.01.01.14.17.21",
-  "published_at": "2027-01-01T14:23:56Z",
+  "version": "2027.01.01.14.55.16",
+  "published_at": "2027-01-01T14:59:29Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-  "sha256": "219546ffc097673bb80e617af045ab93e66e054590c1c67cfac19b57ce8cfd1a",
-  "source_commit": "af69b48085e8374298f6cc75a59344ffa79d5d55",
-  "automated_validation": "passed",
-  "notes": "Viandas: consultá retiros, costos estimados y tareas pendientes desde el Asistente IA"
+  "sha256": "3f282ba47eb129e15a489b463743a350b663bea17d85a52188897292cb1c525a",
+  "source_commit": "3df2808e6ab985357ed1a638a9bbbfadf1689f4b",
+  "notes": "Candidate pendiente de validacion en PC piloto.",
+  "changelog_notes": "integrar consultas gerenciales de Viandas en el asistente de FGPY (#481)"
 }
