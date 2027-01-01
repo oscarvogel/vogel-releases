@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "latest",
-  "version": "2026.12.31.18.20.43",
-  "published_at": "2026-12-31T18:29:38Z",
+  "version": "2027.01.01.14.17.21",
+  "published_at": "2027-01-01T14:42:59Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/latest/FGPY_Produccion_Setup.exe",
-  "sha256": "5fe4c715a494801ab92d429ecd0a8c3fbc9d3227469a2201df53b540e66cbca3",
-  "source_commit": "a198f921e9e365c6be9319b5b1042a538cdaccf0",
+  "sha256": "219546ffc097673bb80e617af045ab93e66e054590c1c67cfac19b57ce8cfd1a",
+  "source_commit": "af69b48085e8374298f6cc75a59344ffa79d5d55",
   "automated_validation": "passed",
-  "notes": "Viandas agrega informes de visitas y retiros tardíos y resúmenes por unidad y origen. Los administradores pueden asignar y revisar tareas de viandas. Los encargados responden desde Mis tareas en el celular."
+  "notes": "Consultá en el Asistente IA las viandas previstas y retiradas, los costos estimados por frente o unidad y las tareas pendientes según tus permisos. El asistente ahora avisa si faltan entregas registradas o datos para comparar períodos. En la búsqueda de órdenes por equipo y fecha, las fechas se muestran completas."
 }
