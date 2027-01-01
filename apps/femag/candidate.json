@@ -1,13 +1,13 @@
 {
-    "schema_version":  1,
-    "app_id":  "femag",
-    "channel":  "candidate",
-    "version":  "2026.12.31.13.42.04",
-    "published_at":  "2026-12-31T13:45:11Z",
-    "validated_at":  "2026-12-31T13:45:11Z",
-    "source_sha":  "be2bffc804e2f67297d678e52cf51d0a33ebae24",
-    "mandatory":  false,
-    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/femag-candidate/FEMAG_Desktop_Produccion_Setup.exe",
-    "sha256":  "21e266b39523e0b49fabe7e9eda8285810c716ebc44afb887cf0cb2a6271fb70",
-    "notes":  "Candidate FEMAG 2026.12.31.13.42.04 validado localmente."
+  "schema_version": 1,
+  "app_id": "femag",
+  "channel": "candidate",
+  "version": "2027.01.01.19.53.44",
+  "published_at": "2027-01-01T19:55:35Z",
+  "validated_at": "2027-01-01T19:55:35Z",
+  "source_sha": "d87f65eee9f9b25901b449eba493fba3c37e046f",
+  "mandatory": false,
+  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/femag-candidate/FEMAG_Desktop_Produccion_Setup.exe",
+  "sha256": "cf912a556836c168c29474eb676de62a76cad703db40d9b799e1c8861dc998a3",
+  "notes": "Candidate FEMAG 2027.01.01.19.53.44 validado localmente."
 }
