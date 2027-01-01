@@ -1,13 +1,13 @@
 {
-    "schema_version":  1,
-    "app_id":  "forestal",
-    "channel":  "candidate",
-    "version":  "2026.12.30.13.33.30",
-    "published_at":  "2026-12-30T13:41:38Z",
-    "mandatory":  false,
-    "download_url":  "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-    "sha256":  "0ad7a78d1e7ddde60b5365f8b59268edfa0ad31ffbff8b3b39c178a1d5c0d15e",
-    "source_commit":  "b3cf4129f72384cf131204f761e9f5305c7c4732",
-    "automated_validation":  "passed",
-    "notes":  "fix(neumaticos): permitir el envío a proveedor desde BODEGA indicando la refacción (#476)"
+  "schema_version": 1,
+  "app_id": "forestal",
+  "channel": "candidate",
+  "version": "2027.01.01.15.01.00",
+  "published_at": "2027-01-01T15:04:54Z",
+  "mandatory": false,
+  "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
+  "sha256": "4b8bee0a8160d0959801fcd4efbb11936a63515bedf24817639ba6f218121ede",
+  "source_commit": "3df2808e6ab985357ed1a638a9bbbfadf1689f4b",
+  "notes": "Candidate pendiente de validacion en PC piloto.",
+  "changelog_notes": "integrar consultas gerenciales de Viandas en el asistente de FGPY (#481)"
 }
