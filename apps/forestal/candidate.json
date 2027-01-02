@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "forestal",
   "channel": "candidate",
-  "version": "2027.01.02.18.20.44",
-  "published_at": "2027-01-02T18:24:45Z",
+  "version": "2027.01.02.19.01.06",
+  "published_at": "2027-01-02T19:04:36Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-  "sha256": "2c84b6a92665e8feaa64d7fb0136d3a06540402006de8abacbe4f2ca406bbdc8",
-  "source_commit": "43daa5e0afac155c5b199733405b07d34feb9a23",
+  "sha256": "d4333157539e83cffc689bc985c5bb0b3dc3321a38f14cdd6be36d5a242c7acf",
+  "source_commit": "92f66ba0e3ef9dcab8f66b000d9d0e1126489d60",
   "notes": "Candidate pendiente de validacion en PC piloto.",
   "changelog_notes": "Actualizaciones varias del sistema."
 }
