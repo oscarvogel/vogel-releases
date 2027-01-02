@@ -9,5 +9,10 @@
   "sha256": "8352aa4c2aabbe064762e1bd8225491525e2dd23af6a7cd317863dee208cfaac",
   "source_commit": "1af778b134fe65714e4f0d81de3a1cd9a4b69083",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "Actualizaciones varias del sistema."
+  "changelog_notes": [
+    "Neumáticos: se asignan por patente, sin indicar posición, y se pueden trasladar entre unidades.",
+    "Neumáticos: comprobante al recibir del proveedor y reimpresión de envíos y recepciones anteriores.",
+    "Asistente IA: mejoras en los envíos a proveedor y control para no registrar dos veces la misma acción.",
+    "Órdenes: las fechas se ven completas al buscar por equipo y fecha."
+  ]
 }
