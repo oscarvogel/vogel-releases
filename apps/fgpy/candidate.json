@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "fgpy",
   "channel": "candidate",
-  "version": "2027.01.01.14.55.16",
-  "published_at": "2027-01-01T14:59:29Z",
+  "version": "2027.01.02.11.16.46",
+  "published_at": "2027-01-02T11:20:53Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/FGPY_Produccion_Setup.exe",
-  "sha256": "3f282ba47eb129e15a489b463743a350b663bea17d85a52188897292cb1c525a",
-  "source_commit": "3df2808e6ab985357ed1a638a9bbbfadf1689f4b",
+  "sha256": "e8e5c466b2c9a09a51128953410e92d1ad66eb0c814dc5be57fbea64b41a22d6",
+  "source_commit": "03156c74034bbeca49bbfb8ea33c578cb677a773",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "integrar consultas gerenciales de Viandas en el asistente de FGPY (#481)"
+  "changelog_notes": "Actualizaciones varias del sistema."
 }
