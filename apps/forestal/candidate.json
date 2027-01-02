@@ -2,12 +2,12 @@
   "schema_version": 1,
   "app_id": "forestal",
   "channel": "candidate",
-  "version": "2027.01.01.15.01.00",
-  "published_at": "2027-01-01T15:04:54Z",
+  "version": "2027.01.02.11.22.27",
+  "published_at": "2027-01-02T11:25:54Z",
   "mandatory": false,
   "download_url": "https://github.com/oscarvogel/vogel-releases/releases/download/candidate/Forestal_Produccion_Setup.exe",
-  "sha256": "4b8bee0a8160d0959801fcd4efbb11936a63515bedf24817639ba6f218121ede",
-  "source_commit": "3df2808e6ab985357ed1a638a9bbbfadf1689f4b",
+  "sha256": "4b741223e3cbe9ed45a6932fccbc2dd19a83aa8eab0f1b51df3c594558145237",
+  "source_commit": "03156c74034bbeca49bbfb8ea33c578cb677a773",
   "notes": "Candidate pendiente de validacion en PC piloto.",
-  "changelog_notes": "integrar consultas gerenciales de Viandas en el asistente de FGPY (#481)"
+  "changelog_notes": "Actualizaciones varias del sistema."
 }
